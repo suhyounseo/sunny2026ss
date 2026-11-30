@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_cleanup_20261127_2';
+const VERSION = 'nice_1128_new_20261130_1';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -1054,7 +1054,7 @@ const SILHOUETTE_1012_LUXURY_CODES = ['S1012001B', 'S1012001K', 'S1012001P', 'S1
 const SILHOUETTE_1012_LUXURY_SET = new Set(SILHOUETTE_1012_LUXURY_CODES);
 const SILHOUETTE_HOME_LUXURY_CODES = ['S92901V', 'S93001', 'S92902W'];
 const SILHOUETTE_HOME_LUXURY_SET = new Set(SILHOUETTE_HOME_LUXURY_CODES);
-const isLuxuryNew929Product = p => p.sourceInfo === 'NICE_1107' && p.supplier !== '티아라';
+const isLuxuryNew929Product = p => p.sourceInfo === 'NICE_1128' && p.supplier !== '티아라';
 const isSeptemberNewProduct = p => p.collection === 'SEPTEMBER_NEW' || hasTag(p, '9월신상');
 const isAugustNewProduct = p => p.collection === 'AUGUST_NEW' || hasTag(p, '8월신상');
 const isJulyNewProduct = p => p.collection === 'JULY_NEW' || hasTag(p, '7월신상');
@@ -2145,7 +2145,7 @@ function match(p) {
   else if (FILTER === 'BEST') f = NICE_PICK_CODES.includes(codeOf(p));
   else if (FILTER === 'COSTUME') f = isCostume(p);
   else if (FILTER === 'ANC_NEW') f = isCurrentAnkProduct(p);
-  else if (FILTER === 'TIARA_NEW') f = p.sourceInfo === 'NICE_1107' && p.supplier === '티아라';
+  else if (FILTER === 'TIARA_NEW') f = p.sourceInfo === 'NICE_1128' && p.supplier === '티아라';
   else if (FILTER === 'LUXURY_NEW') f = isLuxuryNew929Product(p);
   else if (STYLE_FILTER_TYPES[FILTER]) f = styleScores(p)[STYLE_FILTER_TYPES[FILTER]] >= STYLE_FILTER_THRESHOLD;
   else if (FILTER === 'MINI') f = p.category === 'MINI' || p.length === '미니' || hasTag(p, 'MINI');
@@ -2592,7 +2592,7 @@ function renderHome() {
   // Keep familiar products first on the home preview; show one color per new design.
   // P and V are provisional representative choices until the photo colors are confirmed.
   const luxury1012Representatives = ['S1012001P', 'S1012002V'].map(code => luxury1012.find(p => codeOf(p) === code)).filter(Boolean);
-  const novemberNew = sortNewBySupplierAndCode(visible.filter(p => p.sourceInfo === 'NICE_1107'));
+  const novemberNew = sortNewBySupplierAndCode(visible.filter(p => p.sourceInfo === 'NICE_1128'));
   const luxuryNovember = novemberNew.filter(p => p.supplier !== '티아라');
   const jessicaWinter = sortJessicaWinter(visible.filter(p => p.sourceInfo === 'JESSICA_WINTER_2026'));
   const luxuryOct18 = sortProducts(visible.filter(p => p.sourceInfo === 'NICE_1018' && p.supplier !== '티아라')).slice(0, 12);
@@ -2621,7 +2621,7 @@ function renderHome() {
       allMore: '전체보기'
     },
     en: {
-      luxuryNewDesc: 'Explore the latest premium arrivals updated on September 29.',
+      luxuryNewDesc: 'Explore the latest premium arrivals.',
       luxuryNewMore: 'View Luxury New',
       newDesc: 'Selected new arrivals from NICE.',
       tiaraDesc: 'Discover the latest glamorous Tiara styles.',
@@ -2633,7 +2633,7 @@ function renderHome() {
       allMore: 'View All'
     },
     zh: {
-      luxuryNewDesc: '先查看9月29日更新的高级新款。',
+      luxuryNewDesc: '查看最新高级新款。',
       luxuryNewMore: '查看高级新款',
       newDesc: 'NICE精选新款。',
       tiaraDesc: '查看Tiara最新华丽女装。',
@@ -2645,7 +2645,7 @@ function renderHome() {
       allMore: '查看全部'
     },
     ja: {
-      luxuryNewDesc: '9月29日に更新したプレミアム新作を先にご覧ください。',
+      luxuryNewDesc: '最新のプレミアム新作をご覧ください。',
       luxuryNewMore: 'ラグジュアリー新作を見る',
       newDesc: 'NICEが選んだ新作スタイルです。',
       tiaraDesc: 'Tiaraの華やかな最新スタイルをご覧ください。',
@@ -3279,11 +3279,12 @@ Promise.all([
   fetch('./products-tiara-1020.json?v=' + VERSION).then(r => r.ok ? r.json() : []),
   fetch('./products-1107.json?v=' + VERSION).then(r => r.ok ? r.json() : []),
   fetch('./products-jessica-winter-2026.json?v=' + VERSION).then(r => r.ok ? r.json() : []),
-  fetch('./products-anc-5101-5180.json?v=' + VERSION).then(r => r.ok ? r.json() : [])
+  fetch('./products-anc-5101-5180.json?v=' + VERSION).then(r => r.ok ? r.json() : []),
+  fetch('./products-1128.json?v=' + VERSION).then(r => r.ok ? r.json() : [])
 ])
-  .then(([baseProducts, new929, silhouetteNew, tiara1001, silhouette1012, t059Patch, productInfo1007, productInfo1017, oct18New, tiara1020, nov1107, jessicaWinter2026, ancWinterNew]) => {
+  .then(([baseProducts, new929, silhouetteNew, tiara1001, silhouette1012, t059Patch, productInfo1007, productInfo1017, oct18New, tiara1020, nov1107, jessicaWinter2026, ancWinterNew, nov1128]) => {
     const merged = new Map();
-    [...silhouette1012, ...new929, ...silhouetteNew, ...tiara1001, ...t059Patch, ...baseProducts, ...oct18New, ...tiara1020, ...nov1107, ...jessicaWinter2026, ...ancWinterNew].forEach(p => merged.set(codeOf(p), p));
+    [...silhouette1012, ...new929, ...silhouetteNew, ...tiara1001, ...t059Patch, ...baseProducts, ...oct18New, ...tiara1020, ...nov1107, ...jessicaWinter2026, ...ancWinterNew, ...nov1128].forEach(p => merged.set(codeOf(p), p));
     const infoOverrides = productInfo1007 && typeof productInfo1007 === 'object' ? productInfo1007 : {};
     const infoOct17 = productInfo1017 && typeof productInfo1017 === 'object' ? productInfo1017 : {};
     PRODUCTS = [...merged.values()]
