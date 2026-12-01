@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_1128_price_20261201_1';
+const VERSION = 'nice_1128_variants_20261201_2';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -2233,9 +2233,25 @@ function productCard(p, compact = false) {
 function choose(list, limit) {
   return list.filter(p => mainImg(p)).slice(0, limit);
 }
+// Homepage only: retain one card per design, preferring the designated general color.
+function homeDesignRepresentatives(items) {
+  const preferred = new Map();
+  for (const p of items) {
+    if (p.homeRepresentative === true) preferred.set(designGroupKey(p), p);
+  }
+  const seen = new Set();
+  const result = [];
+  for (const p of items) {
+    const key = designGroupKey(p);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    result.push(preferred.get(key) || p);
+  }
+  return result;
+}
 function sectionBlock(label, desc, items, moreFilter = '', moreText = t('viewAllProducts'), previewLimit = 8) {
   if (!items.length) return '';
-  const previewItems = items.slice(0, previewLimit);
+  const previewItems = homeDesignRepresentatives(items).slice(0, previewLimit);
   const moreButton = moreFilter ? `<button class="section-more" type="button" data-f="${moreFilter}">${moreText}</button>` : '';
   return `<section class="show-section home-preview-section luxe-section"><div class="section-head"><div><h3>${label}</h3><p>${desc}</p></div></div><div class="rail home-preview-rail">${previewItems.map(p => productCard(p, true)).join('')}</div>${moreButton}</section>`;
 }
@@ -2600,7 +2616,7 @@ function renderHome() {
   const tiaraHomeCodes = ['T223', 'T225', 'T229', 'T233', 'T267', 'T280', 'T208', 'T214', 'T190', 'T211', 'T183', 'T206'];
   const visibleMap = new Map(visible.map(p => [codeOf(p), p]));
   const tiaraHome = novemberNew.filter(p => p.supplier === '티아라');
-  const gallery = sortProducts(visible).slice(0, 16);
+  const gallery = homeDesignRepresentatives(sortProducts(visible)).slice(0, 16);
   const heroProducts = showroomHeroItems(visible);
   if (!heroProducts.length) heroProducts.push(...[...editorPreview, ...fresh, ...gallery].filter(p => mainImg(p)).slice(0, 6));
   title.textContent = '';

@@ -165,7 +165,11 @@
       "지나"
     ],
     "desc": "베이지 랩카라 벨티드 플레어 미니원피스입니다.",
-    "description": "베이지 랩카라 벨티드 플레어 미니원피스입니다."
+    "description": "베이지 랩카라 벨티드 플레어 미니원피스입니다.",
+    "designGroupId": "NICE-1128-501",
+    "homeRepresentative": false,
+    "variantColor": "베이지",
+    "color": "베이지"
   },
   {
     "code": "T502",
@@ -249,7 +253,11 @@
       "지나"
     ],
     "desc": "블랙 랩카라 벨티드 플레어 미니원피스입니다.",
-    "description": "블랙 랩카라 벨티드 플레어 미니원피스입니다."
+    "description": "블랙 랩카라 벨티드 플레어 미니원피스입니다.",
+    "designGroupId": "NICE-1128-501",
+    "homeRepresentative": true,
+    "variantColor": "블랙",
+    "color": "블랙"
   },
   {
     "code": "T541",
@@ -501,7 +509,11 @@
       "지나"
     ],
     "desc": "브라운 플로킹 스퀘어넥 슬림 미디원피스입니다.",
-    "description": "브라운 플로킹 스퀘어넥 슬림 미디원피스입니다."
+    "description": "브라운 플로킹 스퀘어넥 슬림 미디원피스입니다.",
+    "designGroupId": "NICE-1128-543",
+    "homeRepresentative": false,
+    "variantColor": "브라운",
+    "color": "브라운"
   },
   {
     "code": "T544",
@@ -585,7 +597,11 @@
       "지나"
     ],
     "desc": "블랙 플로킹 스퀘어넥 슬림 미디원피스입니다.",
-    "description": "블랙 플로킹 스퀘어넥 슬림 미디원피스입니다."
+    "description": "블랙 플로킹 스퀘어넥 슬림 미디원피스입니다.",
+    "designGroupId": "NICE-1128-543",
+    "homeRepresentative": true,
+    "variantColor": "블랙",
+    "color": "블랙"
   },
   {
     "code": "T493",
@@ -669,7 +685,11 @@
       "그레이스"
     ],
     "desc": "로즈베이지 랩셔링 플레어 투피스입니다.",
-    "description": "로즈베이지 랩셔링 플레어 투피스입니다."
+    "description": "로즈베이지 랩셔링 플레어 투피스입니다.",
+    "designGroupId": "NICE-1128-493",
+    "homeRepresentative": false,
+    "variantColor": "로즈베이지",
+    "color": "로즈베이지"
   },
   {
     "code": "T494",
@@ -753,7 +773,11 @@
       "그레이스"
     ],
     "desc": "딥네이비 랩셔링 플레어 투피스입니다.",
-    "description": "딥네이비 랩셔링 플레어 투피스입니다."
+    "description": "딥네이비 랩셔링 플레어 투피스입니다.",
+    "designGroupId": "NICE-1128-493",
+    "homeRepresentative": true,
+    "variantColor": "딥네이비",
+    "color": "딥네이비"
   },
   {
     "code": "T503",
@@ -837,7 +861,11 @@
       "희야"
     ],
     "desc": "샴페인 비즈 코르셋 플레어 투피스입니다.",
-    "description": "샴페인 비즈 코르셋 플레어 투피스입니다."
+    "description": "샴페인 비즈 코르셋 플레어 투피스입니다.",
+    "designGroupId": "NICE-1128-503",
+    "homeRepresentative": false,
+    "variantColor": "샴페인",
+    "color": "샴페인"
   },
   {
     "code": "T504",
@@ -921,7 +949,11 @@
       "희야"
     ],
     "desc": "실버그레이 비즈 코르셋 플레어 투피스입니다.",
-    "description": "실버그레이 비즈 코르셋 플레어 투피스입니다."
+    "description": "실버그레이 비즈 코르셋 플레어 투피스입니다.",
+    "designGroupId": "NICE-1128-503",
+    "homeRepresentative": true,
+    "variantColor": "실버그레이",
+    "color": "실버그레이"
   },
   {
     "code": "T505",
@@ -1169,7 +1201,11 @@
       "희야"
     ],
     "desc": "카멜 코르셋버튼 플레어 투피스입니다.",
-    "description": "카멜 코르셋버튼 플레어 투피스입니다."
+    "description": "카멜 코르셋버튼 플레어 투피스입니다.",
+    "designGroupId": "NICE-1128-507",
+    "homeRepresentative": true,
+    "variantColor": "카멜",
+    "color": "카멜"
   },
   {
     "code": "T508",
@@ -1253,7 +1289,11 @@
       "희야"
     ],
     "desc": "핑크 코르셋버튼 플레어 투피스입니다.",
-    "description": "핑크 코르셋버튼 플레어 투피스입니다."
+    "description": "핑크 코르셋버튼 플레어 투피스입니다.",
+    "designGroupId": "NICE-1128-507",
+    "homeRepresentative": false,
+    "variantColor": "핑크",
+    "color": "핑크"
   },
   {
     "code": "T545",
@@ -1673,7 +1713,11 @@
       "임마누엘"
     ],
     "desc": "와인 오프숄더 드레이프 슬림 미디원피스입니다.",
-    "description": "와인 오프숄더 드레이프 슬림 미디원피스입니다."
+    "description": "와인 오프숄더 드레이프 슬림 미디원피스입니다.",
+    "designGroupId": "NICE-1128-533",
+    "homeRepresentative": false,
+    "variantColor": "와인",
+    "color": "와인"
   },
   {
     "code": "T534",
@@ -1757,7 +1801,11 @@
       "임마누엘"
     ],
     "desc": "블랙 오프숄더 드레이프 슬림 미디원피스입니다.",
-    "description": "블랙 오프숄더 드레이프 슬림 미디원피스입니다."
+    "description": "블랙 오프숄더 드레이프 슬림 미디원피스입니다.",
+    "designGroupId": "NICE-1128-533",
+    "homeRepresentative": true,
+    "variantColor": "블랙",
+    "color": "블랙"
   },
   {
     "code": "T535",
@@ -2007,7 +2055,11 @@
       "펄"
     ],
     "desc": "아이보리 골드버튼 스퀘어넥 미디 투피스입니다.",
-    "description": "아이보리 골드버튼 스퀘어넥 미디 투피스입니다."
+    "description": "아이보리 골드버튼 스퀘어넥 미디 투피스입니다.",
+    "designGroupId": "NICE-1128-495",
+    "homeRepresentative": true,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T496",
@@ -2089,7 +2141,11 @@
       "펄"
     ],
     "desc": "블러시핑크 골드버튼 스퀘어넥 미디 투피스입니다.",
-    "description": "블러시핑크 골드버튼 스퀘어넥 미디 투피스입니다."
+    "description": "블러시핑크 골드버튼 스퀘어넥 미디 투피스입니다.",
+    "designGroupId": "NICE-1128-495",
+    "homeRepresentative": false,
+    "variantColor": "블러시핑크",
+    "color": "블러시핑크"
   },
   {
     "code": "T497",
@@ -2591,7 +2647,11 @@
       "펄"
     ],
     "desc": "와인 벨벳 버클포인트 슬림 미디원피스입니다.",
-    "description": "와인 벨벳 버클포인트 슬림 미디원피스입니다."
+    "description": "와인 벨벳 버클포인트 슬림 미디원피스입니다.",
+    "designGroupId": "NICE-1128-539",
+    "homeRepresentative": false,
+    "variantColor": "와인",
+    "color": "와인"
   },
   {
     "code": "T540",
@@ -2675,7 +2735,11 @@
       "펄"
     ],
     "desc": "블랙 벨벳 버클포인트 슬림 미디원피스입니다.",
-    "description": "블랙 벨벳 버클포인트 슬림 미디원피스입니다."
+    "description": "블랙 벨벳 버클포인트 슬림 미디원피스입니다.",
+    "designGroupId": "NICE-1128-539",
+    "homeRepresentative": true,
+    "variantColor": "블랙",
+    "color": "블랙"
   },
   {
     "code": "T529",
@@ -2759,7 +2823,11 @@
       "세윤"
     ],
     "desc": "크림 레이스 스퀘어넥 플레어 투피스입니다.",
-    "description": "크림 레이스 스퀘어넥 플레어 투피스입니다."
+    "description": "크림 레이스 스퀘어넥 플레어 투피스입니다.",
+    "designGroupId": "NICE-1128-529",
+    "homeRepresentative": false,
+    "variantColor": "크림",
+    "color": "크림"
   },
   {
     "code": "T530",
@@ -2843,7 +2911,11 @@
       "세윤"
     ],
     "desc": "블랙 레이스 스퀘어넥 플레어 투피스입니다.",
-    "description": "블랙 레이스 스퀘어넥 플레어 투피스입니다."
+    "description": "블랙 레이스 스퀘어넥 플레어 투피스입니다.",
+    "designGroupId": "NICE-1128-529",
+    "homeRepresentative": true,
+    "variantColor": "블랙",
+    "color": "블랙"
   },
   {
     "code": "T531",
@@ -2925,7 +2997,11 @@
       "세윤"
     ],
     "desc": "아이보리 블랙리본 플리츠 미니원피스입니다.",
-    "description": "아이보리 블랙리본 플리츠 미니원피스입니다."
+    "description": "아이보리 블랙리본 플리츠 미니원피스입니다.",
+    "designGroupId": "NICE-1128-531",
+    "homeRepresentative": true,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T532",
@@ -3007,7 +3083,11 @@
       "세윤"
     ],
     "desc": "그레이 블랙리본 플리츠 미니원피스입니다.",
-    "description": "그레이 블랙리본 플리츠 미니원피스입니다."
+    "description": "그레이 블랙리본 플리츠 미니원피스입니다.",
+    "designGroupId": "NICE-1128-531",
+    "homeRepresentative": false,
+    "variantColor": "그레이",
+    "color": "그레이"
   },
   {
     "code": "T491",
@@ -3089,7 +3169,11 @@
       "써니"
     ],
     "desc": "라벤더 레이스 오프숄더 슬릿 미디원피스입니다.",
-    "description": "라벤더 레이스 오프숄더 슬릿 미디원피스입니다."
+    "description": "라벤더 레이스 오프숄더 슬릿 미디원피스입니다.",
+    "designGroupId": "NICE-1128-491",
+    "homeRepresentative": false,
+    "variantColor": "라벤더",
+    "color": "라벤더"
   },
   {
     "code": "T492",
@@ -3171,7 +3255,11 @@
       "써니"
     ],
     "desc": "딥블루 레이스 오프숄더 슬릿 미디원피스입니다.",
-    "description": "딥블루 레이스 오프숄더 슬릿 미디원피스입니다."
+    "description": "딥블루 레이스 오프숄더 슬릿 미디원피스입니다.",
+    "designGroupId": "NICE-1128-491",
+    "homeRepresentative": true,
+    "variantColor": "딥블루",
+    "color": "딥블루"
   },
   {
     "code": "T465",
@@ -3455,7 +3543,11 @@
       "티아라"
     ],
     "desc": "아이보리 트위드 벨티드 재킷 쓰리피스입니다.",
-    "description": "아이보리 트위드 벨티드 재킷 쓰리피스입니다."
+    "description": "아이보리 트위드 벨티드 재킷 쓰리피스입니다.",
+    "designGroupId": "NICE-1128-467",
+    "homeRepresentative": true,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T468",
@@ -3558,7 +3650,11 @@
       "티아라"
     ],
     "desc": "브라운 트위드 벨티드 재킷 쓰리피스입니다.",
-    "description": "브라운 트위드 벨티드 재킷 쓰리피스입니다."
+    "description": "브라운 트위드 벨티드 재킷 쓰리피스입니다.",
+    "designGroupId": "NICE-1128-467",
+    "homeRepresentative": false,
+    "variantColor": "브라운",
+    "color": "브라운"
   },
   {
     "code": "T469",
@@ -3666,7 +3762,11 @@
       "티아라"
     ],
     "desc": "카멜 트위드 벨티드 재킷 쓰리피스입니다.",
-    "description": "카멜 트위드 벨티드 재킷 쓰리피스입니다."
+    "description": "카멜 트위드 벨티드 재킷 쓰리피스입니다.",
+    "designGroupId": "NICE-1128-467",
+    "homeRepresentative": false,
+    "variantColor": "카멜",
+    "color": "카멜"
   },
   {
     "code": "T470",
@@ -3754,7 +3854,11 @@
       "티아라"
     ],
     "desc": "핑크 카라니트탑 차콜 플리츠스커트 투피스입니다.",
-    "description": "핑크 카라니트탑 차콜 플리츠스커트 투피스입니다."
+    "description": "핑크 카라니트탑 차콜 플리츠스커트 투피스입니다.",
+    "designGroupId": "NICE-1128-470",
+    "homeRepresentative": true,
+    "variantColor": "핑크",
+    "color": "핑크"
   },
   {
     "code": "T471",
@@ -3930,7 +4034,11 @@
       "티아라"
     ],
     "desc": "스카이블루 카라니트탑 블랙 플리츠스커트 투피스입니다.",
-    "description": "스카이블루 카라니트탑 블랙 플리츠스커트 투피스입니다."
+    "description": "스카이블루 카라니트탑 블랙 플리츠스커트 투피스입니다.",
+    "designGroupId": "NICE-1128-470",
+    "homeRepresentative": false,
+    "variantColor": "스카이블루",
+    "color": "스카이블루"
   },
   {
     "code": "T473",
@@ -4657,7 +4765,11 @@
     ],
     "desc": "베이지 트위드 미니원피스 재킷세트입니다. 표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
     "description": "베이지 트위드 미니원피스 재킷세트입니다. 표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
-    "componentPriceText": "표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다."
+    "componentPriceText": "표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
+    "designGroupId": "NICE-1128-480",
+    "homeRepresentative": true,
+    "variantColor": "베이지",
+    "color": "베이지"
   },
   {
     "code": "T481",
@@ -4761,7 +4873,11 @@
     ],
     "desc": "아이보리 트위드 미니원피스 재킷세트입니다. 표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
     "description": "아이보리 트위드 미니원피스 재킷세트입니다. 표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
-    "componentPriceText": "표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다."
+    "componentPriceText": "표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
+    "designGroupId": "NICE-1128-480",
+    "homeRepresentative": false,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T482",
@@ -4865,7 +4981,11 @@
     ],
     "desc": "네이비 패턴 트위드 미니원피스 재킷세트입니다. 표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
     "description": "네이비 패턴 트위드 미니원피스 재킷세트입니다. 표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
-    "componentPriceText": "표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다."
+    "componentPriceText": "표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
+    "designGroupId": "NICE-1128-480",
+    "homeRepresentative": false,
+    "variantColor": "네이비",
+    "color": "네이비"
   },
   {
     "code": "T483",
@@ -4974,7 +5094,11 @@
     ],
     "desc": "핑크 패턴 트위드 미니원피스 재킷세트입니다. 표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
     "description": "핑크 패턴 트위드 미니원피스 재킷세트입니다. 표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
-    "componentPriceText": "표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다."
+    "componentPriceText": "표시된 가격은 기본안감 재킷과 원피스의 세트 가격입니다. 패딩안감 재킷으로 변경 시 6,000원이 추가됩니다.",
+    "designGroupId": "NICE-1128-480",
+    "homeRepresentative": false,
+    "variantColor": "핑크",
+    "color": "핑크"
   },
   {
     "code": "T484",
@@ -5123,7 +5247,11 @@
       "티아라"
     ],
     "desc": "아이보리 퍼트리밍 벨티드 아우터입니다.",
-    "description": "아이보리 퍼트리밍 벨티드 아우터입니다."
+    "description": "아이보리 퍼트리밍 벨티드 아우터입니다.",
+    "designGroupId": "NICE-1128-485",
+    "homeRepresentative": true,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T486",
@@ -5204,7 +5332,11 @@
       "티아라"
     ],
     "desc": "핑크 퍼트리밍 벨티드 미니 아우터입니다.",
-    "description": "핑크 퍼트리밍 벨티드 미니 아우터입니다."
+    "description": "핑크 퍼트리밍 벨티드 미니 아우터입니다.",
+    "designGroupId": "NICE-1128-485",
+    "homeRepresentative": false,
+    "variantColor": "핑크",
+    "color": "핑크"
   },
   {
     "code": "T509",
@@ -5287,7 +5419,11 @@
       "티아라"
     ],
     "desc": "아이보리 시스루러플 탑 스커트 투피스입니다.",
-    "description": "아이보리 시스루러플 탑 스커트 투피스입니다."
+    "description": "아이보리 시스루러플 탑 스커트 투피스입니다.",
+    "designGroupId": "NICE-1128-509",
+    "homeRepresentative": true,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T510",
@@ -5370,7 +5506,11 @@
       "티아라"
     ],
     "desc": "핑크 시스루러플 탑 스커트 투피스입니다.",
-    "description": "핑크 시스루러플 탑 스커트 투피스입니다."
+    "description": "핑크 시스루러플 탑 스커트 투피스입니다.",
+    "designGroupId": "NICE-1128-509",
+    "homeRepresentative": false,
+    "variantColor": "핑크",
+    "color": "핑크"
   },
   {
     "code": "T511",
@@ -5732,7 +5872,11 @@
       "티아라"
     ],
     "desc": "베이지 케이프니트 화이트 팬츠 투피스입니다.",
-    "description": "베이지 케이프니트 화이트 팬츠 투피스입니다."
+    "description": "베이지 케이프니트 화이트 팬츠 투피스입니다.",
+    "designGroupId": "NICE-1128-514",
+    "homeRepresentative": false,
+    "variantColor": "베이지",
+    "color": "베이지"
   },
   {
     "code": "T515",
@@ -5815,7 +5959,11 @@
       "티아라"
     ],
     "desc": "블랙 케이프니트 팬츠 투피스입니다.",
-    "description": "블랙 케이프니트 팬츠 투피스입니다."
+    "description": "블랙 케이프니트 팬츠 투피스입니다.",
+    "designGroupId": "NICE-1128-514",
+    "homeRepresentative": true,
+    "variantColor": "블랙",
+    "color": "블랙"
   },
   {
     "code": "T516",
@@ -5898,7 +6046,11 @@
       "티아라"
     ],
     "desc": "아이보리 머플러니트탑 미니스커트 투피스입니다.",
-    "description": "아이보리 머플러니트탑 미니스커트 투피스입니다."
+    "description": "아이보리 머플러니트탑 미니스커트 투피스입니다.",
+    "designGroupId": "NICE-1128-516",
+    "homeRepresentative": true,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T517",
@@ -5983,7 +6135,11 @@
       "티아라"
     ],
     "desc": "카멜 머플러니트탑 플레어 미니스커트 투피스입니다.",
-    "description": "카멜 머플러니트탑 플레어 미니스커트 투피스입니다."
+    "description": "카멜 머플러니트탑 플레어 미니스커트 투피스입니다.",
+    "designGroupId": "NICE-1128-516",
+    "homeRepresentative": false,
+    "variantColor": "카멜",
+    "color": "카멜"
   },
   {
     "code": "T518",
@@ -6156,7 +6312,11 @@
       "티아라"
     ],
     "desc": "베이지 버튼니트 레이스밑단 미니원피스입니다.",
-    "description": "베이지 버튼니트 레이스밑단 미니원피스입니다."
+    "description": "베이지 버튼니트 레이스밑단 미니원피스입니다.",
+    "designGroupId": "NICE-1128-519",
+    "homeRepresentative": true,
+    "variantColor": "베이지",
+    "color": "베이지"
   },
   {
     "code": "T520",
@@ -6239,7 +6399,11 @@
       "티아라"
     ],
     "desc": "브라운 버튼니트 레이스밑단 미니원피스입니다.",
-    "description": "브라운 버튼니트 레이스밑단 미니원피스입니다."
+    "description": "브라운 버튼니트 레이스밑단 미니원피스입니다.",
+    "designGroupId": "NICE-1128-519",
+    "homeRepresentative": false,
+    "variantColor": "브라운",
+    "color": "브라운"
   },
   {
     "code": "T521",
@@ -6762,7 +6926,11 @@
       "티아라"
     ],
     "desc": "아이보리 펀칭니트 러플 미니원피스입니다.",
-    "description": "아이보리 펀칭니트 러플 미니원피스입니다."
+    "description": "아이보리 펀칭니트 러플 미니원피스입니다.",
+    "designGroupId": "NICE-1128-526",
+    "homeRepresentative": true,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T527",
@@ -6845,7 +7013,11 @@
       "티아라"
     ],
     "desc": "핑크 니트 러플밑단 미니원피스입니다.",
-    "description": "핑크 니트 러플밑단 미니원피스입니다."
+    "description": "핑크 니트 러플밑단 미니원피스입니다.",
+    "designGroupId": "NICE-1128-526",
+    "homeRepresentative": false,
+    "variantColor": "핑크",
+    "color": "핑크"
   },
   {
     "code": "T528",
@@ -6928,7 +7100,11 @@
       "티아라"
     ],
     "desc": "베이지 니트 러플밑단 미니원피스입니다.",
-    "description": "베이지 니트 러플밑단 미니원피스입니다."
+    "description": "베이지 니트 러플밑단 미니원피스입니다.",
+    "designGroupId": "NICE-1128-526",
+    "homeRepresentative": false,
+    "variantColor": "베이지",
+    "color": "베이지"
   },
   {
     "code": "T553",
@@ -7197,7 +7373,11 @@
       "티아라"
     ],
     "desc": "더스티핑크 집업 골지 미니원피스입니다.",
-    "description": "더스티핑크 집업 골지 미니원피스입니다."
+    "description": "더스티핑크 집업 골지 미니원피스입니다.",
+    "designGroupId": "NICE-1128-555",
+    "homeRepresentative": false,
+    "variantColor": "더스티핑크",
+    "color": "더스티핑크"
   },
   {
     "code": "T556",
@@ -7280,7 +7460,11 @@
       "티아라"
     ],
     "desc": "브라운 집업 골지 미니원피스입니다.",
-    "description": "브라운 집업 골지 미니원피스입니다."
+    "description": "브라운 집업 골지 미니원피스입니다.",
+    "designGroupId": "NICE-1128-555",
+    "homeRepresentative": true,
+    "variantColor": "브라운",
+    "color": "브라운"
   },
   {
     "code": "T557",
@@ -7363,7 +7547,11 @@
       "티아라"
     ],
     "desc": "그레이 배색포켓 집업 니트 미니원피스입니다.",
-    "description": "그레이 배색포켓 집업 니트 미니원피스입니다."
+    "description": "그레이 배색포켓 집업 니트 미니원피스입니다.",
+    "designGroupId": "NICE-1128-557",
+    "homeRepresentative": false,
+    "variantColor": "그레이",
+    "color": "그레이"
   },
   {
     "code": "T558",
@@ -7446,7 +7634,11 @@
       "티아라"
     ],
     "desc": "네이비 배색포켓 집업 니트 미니원피스입니다.",
-    "description": "네이비 배색포켓 집업 니트 미니원피스입니다."
+    "description": "네이비 배색포켓 집업 니트 미니원피스입니다.",
+    "designGroupId": "NICE-1128-557",
+    "homeRepresentative": true,
+    "variantColor": "네이비",
+    "color": "네이비"
   },
   {
     "code": "T559",
@@ -7529,7 +7721,11 @@
       "티아라"
     ],
     "desc": "베이지 슬리브리스 니트 언발 플리츠원피스입니다.",
-    "description": "베이지 슬리브리스 니트 언발 플리츠원피스입니다."
+    "description": "베이지 슬리브리스 니트 언발 플리츠원피스입니다.",
+    "designGroupId": "NICE-1128-559",
+    "homeRepresentative": false,
+    "variantColor": "베이지",
+    "color": "베이지"
   },
   {
     "code": "T560",
@@ -7612,7 +7808,11 @@
       "티아라"
     ],
     "desc": "네이비 슬리브리스 니트 언발 플리츠원피스입니다.",
-    "description": "네이비 슬리브리스 니트 언발 플리츠원피스입니다."
+    "description": "네이비 슬리브리스 니트 언발 플리츠원피스입니다.",
+    "designGroupId": "NICE-1128-559",
+    "homeRepresentative": true,
+    "variantColor": "네이비",
+    "color": "네이비"
   },
   {
     "code": "T561",
@@ -7697,7 +7897,11 @@
       "티아라"
     ],
     "desc": "아이보리 레이스카라 니트 플레어 미니원피스입니다.",
-    "description": "아이보리 레이스카라 니트 플레어 미니원피스입니다."
+    "description": "아이보리 레이스카라 니트 플레어 미니원피스입니다.",
+    "designGroupId": "NICE-1128-561",
+    "homeRepresentative": false,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T562",
@@ -7782,7 +7986,11 @@
       "티아라"
     ],
     "desc": "블랙 레이스카라 니트 플레어 미니원피스입니다.",
-    "description": "블랙 레이스카라 니트 플레어 미니원피스입니다."
+    "description": "블랙 레이스카라 니트 플레어 미니원피스입니다.",
+    "designGroupId": "NICE-1128-561",
+    "homeRepresentative": true,
+    "variantColor": "블랙",
+    "color": "블랙"
   },
   {
     "code": "T563",
@@ -7865,7 +8073,11 @@
       "티아라"
     ],
     "desc": "베이지 케이블 오프숄더 니트 미니원피스입니다.",
-    "description": "베이지 케이블 오프숄더 니트 미니원피스입니다."
+    "description": "베이지 케이블 오프숄더 니트 미니원피스입니다.",
+    "designGroupId": "NICE-1128-563",
+    "homeRepresentative": true,
+    "variantColor": "베이지",
+    "color": "베이지"
   },
   {
     "code": "T564",
@@ -7948,7 +8160,11 @@
       "티아라"
     ],
     "desc": "카키 케이블 오프숄더 니트 미니원피스입니다.",
-    "description": "카키 케이블 오프숄더 니트 미니원피스입니다."
+    "description": "카키 케이블 오프숄더 니트 미니원피스입니다.",
+    "designGroupId": "NICE-1128-563",
+    "homeRepresentative": false,
+    "variantColor": "카키",
+    "color": "카키"
   },
   {
     "code": "T565",
@@ -8129,7 +8345,11 @@
       "티아라"
     ],
     "desc": "베이지 드레이프넥 니트 미니원피스입니다.",
-    "description": "베이지 드레이프넥 니트 미니원피스입니다."
+    "description": "베이지 드레이프넥 니트 미니원피스입니다.",
+    "designGroupId": "NICE-1128-566",
+    "homeRepresentative": true,
+    "variantColor": "베이지",
+    "color": "베이지"
   },
   {
     "code": "T567",
@@ -8217,7 +8437,11 @@
       "티아라"
     ],
     "desc": "모카 드레이프넥 니트 미니원피스입니다.",
-    "description": "모카 드레이프넥 니트 미니원피스입니다."
+    "description": "모카 드레이프넥 니트 미니원피스입니다.",
+    "designGroupId": "NICE-1128-566",
+    "homeRepresentative": false,
+    "variantColor": "모카",
+    "color": "모카"
   },
   {
     "code": "T568",
@@ -8305,7 +8529,11 @@
       "티아라"
     ],
     "desc": "베이지 퍼카라 벨티드 미니세트입니다.",
-    "description": "베이지 퍼카라 벨티드 미니세트입니다."
+    "description": "베이지 퍼카라 벨티드 미니세트입니다.",
+    "designGroupId": "NICE-1128-568",
+    "homeRepresentative": true,
+    "variantColor": "베이지",
+    "color": "베이지"
   },
   {
     "code": "T569",
@@ -8388,7 +8616,11 @@
       "티아라"
     ],
     "desc": "브라운 퍼카라 벨티드 미니세트입니다.",
-    "description": "브라운 퍼카라 벨티드 미니세트입니다."
+    "description": "브라운 퍼카라 벨티드 미니세트입니다.",
+    "designGroupId": "NICE-1128-568",
+    "homeRepresentative": false,
+    "variantColor": "브라운",
+    "color": "브라운"
   },
   {
     "code": "T570",
@@ -8473,7 +8705,11 @@
       "티아라"
     ],
     "desc": "아이보리 비즈스트랩 A라인 미니원피스입니다.",
-    "description": "아이보리 비즈스트랩 A라인 미니원피스입니다."
+    "description": "아이보리 비즈스트랩 A라인 미니원피스입니다.",
+    "designGroupId": "NICE-1128-570",
+    "homeRepresentative": false,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T571",
@@ -8558,7 +8794,11 @@
       "티아라"
     ],
     "desc": "블랙 비즈스트랩 A라인 미니원피스입니다.",
-    "description": "블랙 비즈스트랩 A라인 미니원피스입니다."
+    "description": "블랙 비즈스트랩 A라인 미니원피스입니다.",
+    "designGroupId": "NICE-1128-570",
+    "homeRepresentative": true,
+    "variantColor": "블랙",
+    "color": "블랙"
   },
   {
     "code": "T572",
@@ -8646,7 +8886,11 @@
       "티아라"
     ],
     "desc": "아이보리 골드버튼 니트탑 레드체크 플리츠 투피스입니다.",
-    "description": "아이보리 골드버튼 니트탑 레드체크 플리츠 투피스입니다."
+    "description": "아이보리 골드버튼 니트탑 레드체크 플리츠 투피스입니다.",
+    "designGroupId": "NICE-1128-572",
+    "homeRepresentative": false,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T573",
@@ -8734,7 +8978,11 @@
       "티아라"
     ],
     "desc": "스카이블루 골드버튼 니트탑 네이비체크 플리츠 투피스입니다.",
-    "description": "스카이블루 골드버튼 니트탑 네이비체크 플리츠 투피스입니다."
+    "description": "스카이블루 골드버튼 니트탑 네이비체크 플리츠 투피스입니다.",
+    "designGroupId": "NICE-1128-572",
+    "homeRepresentative": false,
+    "variantColor": "스카이블루",
+    "color": "스카이블루"
   },
   {
     "code": "T574",
@@ -8822,7 +9070,11 @@
       "티아라"
     ],
     "desc": "블랙 골드버튼 니트탑 옐로체크 플리츠 투피스입니다.",
-    "description": "블랙 골드버튼 니트탑 옐로체크 플리츠 투피스입니다."
+    "description": "블랙 골드버튼 니트탑 옐로체크 플리츠 투피스입니다.",
+    "designGroupId": "NICE-1128-572",
+    "homeRepresentative": true,
+    "variantColor": "블랙",
+    "color": "블랙"
   },
   {
     "code": "T575",
@@ -8910,7 +9162,11 @@
       "티아라"
     ],
     "desc": "핑크 골드버튼 니트탑 핑크체크 플리츠 투피스입니다.",
-    "description": "핑크 골드버튼 니트탑 핑크체크 플리츠 투피스입니다."
+    "description": "핑크 골드버튼 니트탑 핑크체크 플리츠 투피스입니다.",
+    "designGroupId": "NICE-1128-572",
+    "homeRepresentative": false,
+    "variantColor": "핑크",
+    "color": "핑크"
   },
   {
     "code": "T489",
@@ -8928,7 +9184,7 @@
     "collectionName": "11월 28일 신상",
     "sourceInfo": "NICE_1128",
     "uploadDate": "2026-11-28",
-    "price": null,
+    "price": 140000,
     "stockStatus": "문의",
     "new": true,
     "isNew": true,
@@ -8994,7 +9250,11 @@
       "예스"
     ],
     "desc": "아이보리 트위드 카라 슬림 미니원피스입니다.",
-    "description": "아이보리 트위드 카라 슬림 미니원피스입니다."
+    "description": "아이보리 트위드 카라 슬림 미니원피스입니다.",
+    "designGroupId": "NICE-1128-489",
+    "homeRepresentative": true,
+    "variantColor": "아이보리",
+    "color": "아이보리"
   },
   {
     "code": "T490",
@@ -9012,7 +9272,7 @@
     "collectionName": "11월 28일 신상",
     "sourceInfo": "NICE_1128",
     "uploadDate": "2026-11-28",
-    "price": null,
+    "price": 140000,
     "stockStatus": "문의",
     "new": true,
     "isNew": true,
@@ -9078,6 +9338,10 @@
       "예스"
     ],
     "desc": "네이비 트위드 카라 슬림 미니원피스입니다.",
-    "description": "네이비 트위드 카라 슬림 미니원피스입니다."
+    "description": "네이비 트위드 카라 슬림 미니원피스입니다.",
+    "designGroupId": "NICE-1128-489",
+    "homeRepresentative": false,
+    "variantColor": "네이비",
+    "color": "네이비"
   }
 ]
