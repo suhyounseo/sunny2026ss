@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_1128_variants_20261201_2';
+const VERSION = 'nice_ai_search_20261216_1';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -3308,12 +3308,14 @@ Promise.all([
       .filter(p => !isShowroomExcludedProduct(p))
       .map(applyProductOverrides)
       .map(normalizeProduct);
-    history.replaceState({ niceView: true, filter: FILTER, search: q.value }, '', location.pathname);
+    const linkedProductCode = new URLSearchParams(location.search).get('product');
+    history.replaceState({ niceView: true, filter: FILTER, search: q.value }, '', location.pathname + location.search);
     updateStaticLanguage();
     buildLangSwitcher();
     buildQuick();
     buildChips();
     render();
+    if (linkedProductCode && PRODUCTS.some(p => codeOf(p) === linkedProductCode && p.vipOnly !== true && visibleToAudience(p))) openDetail(linkedProductCode);
   })
   .catch(() => {
     if (location.protocol === 'file:') {
