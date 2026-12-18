@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_showroom_20261218_3';
+const VERSION = 'nice_showroom_20261218_4';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -340,22 +340,25 @@ function isShowroomExcludedProduct(p) {
 const NICE_PICK_PREVIEW_LIMIT = 16;
 const NICE_PICK_TOTAL_LIMIT = 50;
 const NICE_PICK_CODES = [
-  "T450",
-  "JES-619",
+  "ANC-5049",
   "T385",
-  "T430",
-  "T419",
-  "T416",
+  "JES-619",
+  "T417",
+  "T625",
   "T382",
+  "SIL-ANGEL-PINK",
+  "T450",
+  "T628",
+  "T419",
+  "JINI-006",
+  "T651",
+  "T430",
+  "T416",
   "JES-2609-26",
   "T390",
-  "JINI-006",
-  "SIL-ANGEL-PINK",
   "ANC-5057",
   "ANC-5075",
-  "T417",
   "T420",
-  "ANC-5049",
   "T433",
   "T446",
   "T448",
@@ -386,10 +389,7 @@ const NICE_PICK_CODES = [
   "T254",
   "T258",
   "T295",
-  "T297",
-  "T439",
-  "T424",
-  "T307"
+  "T297"
 ];
 
 const KAKAO_URL = 'https://qr.kakao.com/talk/aGDd1dyfDwbjsvFXshqsTJhGWWc-';
@@ -478,7 +478,7 @@ const I18N = {
     viewAllProducts: '전체 상품 보기',
     julyMore: '7월 신상 더보기',
     augustMore: '8월 신상 더보기',
-    editorsMore: '에디터스픽 더보기',
+    editorsMore: "NICE'S PICK 더보기",
     dmGuideTitle: '캡처/상품코드로 문의 주세요.',
     dmGuideLine: '재고·피팅 바로 확인해드릴게요.',
     luxury: '럭셔리',
@@ -532,7 +532,7 @@ const I18N = {
     viewAllProducts: 'View all products',
     julyMore: 'View July arrivals',
     augustMore: 'View August arrivals',
-    editorsMore: 'View Editor’s Picks',
+    editorsMore: "View NICE'S PICK",
     dmGuideTitle: 'Send a screenshot or product code.',
     dmGuideLine: 'We will quickly check stock and fitting.',
     luxury: 'Luxury',
@@ -736,7 +736,7 @@ const FILTERS_BASE = ['HOME', 'ALL', 'BEST', 'COSTUME', 'ANC_NEW', 'TIARA_NEW', 
 const LABEL = {
   HOME: 'HOME',
   ALL: 'ALL',
-  BEST: "EDITOR'S PICK",
+  BEST: "NICE'S PICK",
   NEW: 'NEW ARRIVAL',
   COSTUME: 'COSTUME',
   ANC_NEW: '앙크 NEW',
@@ -2568,7 +2568,7 @@ function initShowroomHero(items) {
 
 function showroomCategoryNav() {
   const items = [
-    { filter: 'BEST', label: "EDITOR'S PICK" },
+    { filter: 'BEST', label: "NICE'S PICK" },
     { filter: 'COSTUME', label: 'COSTUME' },
     { filter: 'ANC_NEW', label: '앙크 NEW' },
     { filter: 'LUXURY_NEW', label: 'LUXURY NEW' },
@@ -2584,9 +2584,9 @@ function showroomCategoryNav() {
 function showroomPickGrid(items) {
   if (!items.length) return '';
   return `<section class="showroom-pick-section">
-    <div class="section-head showroom-pick-head"><div><span>CURATED FOR YOU</span><h3>이번 주 NICE PICK</h3><p>지금 쇼룸에서 먼저 보여드리고 싶은 스타일입니다.</p></div></div>
+    <div class="section-head showroom-pick-head"><div><span>CURATED FOR YOU</span><h3>NICE'S PICK</h3><p>NICE가 핏과 디자인, 활용도를 고려해 엄선한 스타일입니다.</p></div></div>
     <div class="showroom-pick-grid">${items.slice(0, 12).map(p => productCard(p, true)).join('')}</div>
-    <button class="section-more showroom-view-all showroom-pick-more" type="button" data-f="BEST" aria-label="NICE PICK 전체보기">NICE PICK 더보기 <span aria-hidden="true">›</span></button>
+    <button class="section-more showroom-view-all showroom-pick-more" type="button" data-f="BEST" aria-label="NICE'S PICK 전체보기">NICE'S PICK 더보기 <span aria-hidden="true">›</span></button>
   </section>`;
 }
 
@@ -2636,7 +2636,7 @@ function renderHome() {
       pickDesc: '핏이 좋고 누구나 소화하기 좋은 NICE 추천 스타일입니다.',
       allDesc: '전체 상품을 확인할 수 있습니다.',
       newMore: 'NEW ARRIVAL 더 보기',
-      pickMore: "EDITOR'S PICK 보기",
+      pickMore: "NICE'S PICK 보기",
       allMore: '전체보기'
     },
     en: {
@@ -2648,7 +2648,7 @@ function renderHome() {
       pickDesc: 'Styles recommended by NICE.',
       allDesc: 'Browse the full collection.',
       newMore: 'View NEW ARRIVAL',
-      pickMore: "View EDITOR'S PICK",
+      pickMore: "View NICE'S PICK",
       allMore: 'View All'
     },
     zh: {
