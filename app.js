@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_showroom_20261218_2';
+const VERSION = 'nice_showroom_20261218_3';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -2454,18 +2454,18 @@ function smartStoreItems(visible) {
 
 const SHOWROOM_HERO_SUPPLIERS = ['펄', '지나', '임마누엘', '티아라', '실루엣', '제시카', '앙크최', '지니', '세윤', '희야', '그레이스', '써니', '예스', '햅번'];
 const SHOWROOM_HERO_PREFERRED_CODES = {
-  '펄': 'T425',
-  '지나': 'T428',
-  '임마누엘': 'T412',
-  '티아라': 'T438',
+  '펄': 'T641',
+  '지나': 'T647',
+  '임마누엘': 'T634',
+  '티아라': 'T669',
   '실루엣': 'S92902W',
   '제시카': 'JES-502',
-  '세윤': 'T414',
-  '희야': 'T388',
-  '그레이스': 'T381',
-  '써니': 'T421',
-  '예스': 'T376',
-  '햅번': 'T378'
+  '세윤': 'T638',
+  '희야': 'T653',
+  '그레이스': 'T607',
+  '써니': 'T612',
+  '예스': 'T610',
+  '햅번': 'T613'
 };
 
 function showroomSupplierName(p) {
