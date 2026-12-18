@@ -81,7 +81,14 @@
       "지나"
     ],
     "desc": "블랙 컷아웃 리본넥 슬림 미디원피스입니다.",
-    "description": "블랙 컷아웃 리본넥 슬림 미디원피스입니다."
+    "description": "블랙 컷아웃 리본넥 슬림 미디원피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T501",
@@ -169,7 +176,14 @@
     "designGroupId": "NICE-1128-501",
     "homeRepresentative": false,
     "variantColor": "베이지",
-    "color": "베이지"
+    "color": "베이지",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T502",
@@ -257,7 +271,14 @@
     "designGroupId": "NICE-1128-501",
     "homeRepresentative": true,
     "variantColor": "블랙",
-    "color": "블랙"
+    "color": "블랙",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T541",
@@ -341,7 +362,14 @@
       "지나"
     ],
     "desc": "아이보리 리본타이 니트탑 플레어 미니원피스입니다.",
-    "description": "아이보리 리본타이 니트탑 플레어 미니원피스입니다."
+    "description": "아이보리 리본타이 니트탑 플레어 미니원피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T542",
@@ -425,7 +453,14 @@
       "지나"
     ],
     "desc": "그레이 배색버튼 니트 플레어 미니원피스입니다.",
-    "description": "그레이 배색버튼 니트 플레어 미니원피스입니다."
+    "description": "그레이 배색버튼 니트 플레어 미니원피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T543",
@@ -513,7 +548,14 @@
     "designGroupId": "NICE-1128-543",
     "homeRepresentative": false,
     "variantColor": "브라운",
-    "color": "브라운"
+    "color": "브라운",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T544",
@@ -601,7 +643,14 @@
     "designGroupId": "NICE-1128-543",
     "homeRepresentative": true,
     "variantColor": "블랙",
-    "color": "블랙"
+    "color": "블랙",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T493",
@@ -689,7 +738,15 @@
     "designGroupId": "NICE-1128-493",
     "homeRepresentative": false,
     "variantColor": "로즈베이지",
-    "color": "로즈베이지"
+    "color": "로즈베이지",
+    "size": "55(S) / 66(M)",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS)/77(L)/88(XL) · 스커트 44(XS)/77(L)/88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T494",
@@ -777,7 +834,15 @@
     "designGroupId": "NICE-1128-493",
     "homeRepresentative": true,
     "variantColor": "딥네이비",
-    "color": "딥네이비"
+    "color": "딥네이비",
+    "size": "55(S) / 66(M)",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS)/77(L)/88(XL) · 스커트 44(XS)/77(L)/88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T503",
@@ -865,7 +930,13 @@
     "designGroupId": "NICE-1128-503",
     "homeRepresentative": false,
     "variantColor": "샴페인",
-    "color": "샴페인"
+    "color": "샴페인",
+    "size": "FREE",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": ""
+    }
   },
   {
     "code": "T504",
@@ -953,7 +1024,13 @@
     "designGroupId": "NICE-1128-503",
     "homeRepresentative": true,
     "variantColor": "실버그레이",
-    "color": "실버그레이"
+    "color": "실버그레이",
+    "size": "FREE",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": ""
+    }
   },
   {
     "code": "T505",
@@ -1035,7 +1112,15 @@
       "희야"
     ],
     "desc": "아이보리 골드버튼 니트재킷 미니스커트 투피스입니다.",
-    "description": "아이보리 골드버튼 니트재킷 미니스커트 투피스입니다."
+    "description": "아이보리 골드버튼 니트재킷 미니스커트 투피스입니다.",
+    "size": "구성별 사이즈 참조",
+    "sizeComponents": "상의 FREE · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T506",
@@ -1117,7 +1202,15 @@
       "희야"
     ],
     "desc": "블랙 화이트트리밍 니트재킷 미니스커트 투피스입니다.",
-    "description": "블랙 화이트트리밍 니트재킷 미니스커트 투피스입니다."
+    "description": "블랙 화이트트리밍 니트재킷 미니스커트 투피스입니다.",
+    "size": "구성별 사이즈 참조",
+    "sizeComponents": "상의 FREE · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T507",
@@ -1205,7 +1298,14 @@
     "designGroupId": "NICE-1128-507",
     "homeRepresentative": true,
     "variantColor": "카멜",
-    "color": "카멜"
+    "color": "카멜",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T508",
@@ -1293,7 +1393,14 @@
     "designGroupId": "NICE-1128-507",
     "homeRepresentative": false,
     "variantColor": "핑크",
-    "color": "핑크"
+    "color": "핑크",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T545",
@@ -1377,7 +1484,15 @@
       "희야"
     ],
     "desc": "아이보리 골드버튼 스퀘어넥 플레어 투피스입니다.",
-    "description": "아이보리 골드버튼 스퀘어넥 플레어 투피스입니다."
+    "description": "아이보리 골드버튼 스퀘어넥 플레어 투피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS)/77(L)/88(XL) · 스커트 44(XS)/77(L)/88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T546",
@@ -1461,7 +1576,15 @@
       "희야"
     ],
     "desc": "로즈핑크 스퀘어넥 벨트 플레어 투피스입니다.",
-    "description": "로즈핑크 스퀘어넥 벨트 플레어 투피스입니다."
+    "description": "로즈핑크 스퀘어넥 벨트 플레어 투피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS)/77(L)/88(XL) · 스커트 44(XS)/77(L)/88(XL)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T487",
@@ -1545,7 +1668,15 @@
       "햅번"
     ],
     "desc": "아이보리 퍼프숄더 니트 플레어 투피스입니다.",
-    "description": "아이보리 퍼프숄더 니트 플레어 투피스입니다."
+    "description": "아이보리 퍼프숄더 니트 플레어 투피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS)/77(L) · 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T488",
@@ -1629,7 +1760,15 @@
       "햅번"
     ],
     "desc": "스카이블루 트위드 배색 플레어 투피스입니다.",
-    "description": "스카이블루 트위드 배색 플레어 투피스입니다."
+    "description": "스카이블루 트위드 배색 플레어 투피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS)/77(L) · 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T533",
@@ -1717,7 +1856,14 @@
     "designGroupId": "NICE-1128-533",
     "homeRepresentative": false,
     "variantColor": "와인",
-    "color": "와인"
+    "color": "와인",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T534",
@@ -1805,7 +1951,14 @@
     "designGroupId": "NICE-1128-533",
     "homeRepresentative": true,
     "variantColor": "블랙",
-    "color": "블랙"
+    "color": "블랙",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T535",
@@ -1889,7 +2042,14 @@
       "임마누엘"
     ],
     "desc": "누드핑크 시스루절개 머메이드 롱원피스입니다.",
-    "description": "누드핑크 시스루절개 머메이드 롱원피스입니다."
+    "description": "누드핑크 시스루절개 머메이드 롱원피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T536",
@@ -1973,7 +2133,14 @@
       "임마누엘"
     ],
     "desc": "블랙 시스루절개 슬림 롱원피스입니다.",
-    "description": "블랙 시스루절개 슬림 롱원피스입니다."
+    "description": "블랙 시스루절개 슬림 롱원피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T495",
@@ -2059,7 +2226,14 @@
     "designGroupId": "NICE-1128-495",
     "homeRepresentative": true,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T496",
@@ -2145,7 +2319,14 @@
     "designGroupId": "NICE-1128-495",
     "homeRepresentative": false,
     "variantColor": "블러시핑크",
-    "color": "블러시핑크"
+    "color": "블러시핑크",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T497",
@@ -2227,7 +2408,14 @@
       "펄"
     ],
     "desc": "베이지 트위드 스퀘어넥 미니원피스입니다.",
-    "description": "베이지 트위드 스퀘어넥 미니원피스입니다."
+    "description": "베이지 트위드 스퀘어넥 미니원피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T498",
@@ -2311,7 +2499,14 @@
       "펄"
     ],
     "desc": "그레이체크 골드버튼 플레어 미니원피스입니다.",
-    "description": "그레이체크 골드버튼 플레어 미니원피스입니다."
+    "description": "그레이체크 골드버튼 플레어 미니원피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T499",
@@ -2395,7 +2590,14 @@
       "지나"
     ],
     "desc": "로즈핑크 스트링넥 슬림 미디원피스입니다.",
-    "description": "로즈핑크 스트링넥 슬림 미디원피스입니다."
+    "description": "로즈핑크 스트링넥 슬림 미디원피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T537",
@@ -2479,7 +2681,14 @@
       "펄"
     ],
     "desc": "핑크 트위드 스퀘어넥 플레어 미니원피스입니다.",
-    "description": "핑크 트위드 스퀘어넥 플레어 미니원피스입니다."
+    "description": "핑크 트위드 스퀘어넥 플레어 미니원피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T538",
@@ -2563,7 +2772,14 @@
       "펄"
     ],
     "desc": "블랙 트위드 골드버튼 플레어 미니원피스입니다.",
-    "description": "블랙 트위드 골드버튼 플레어 미니원피스입니다."
+    "description": "블랙 트위드 골드버튼 플레어 미니원피스입니다.",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T539",
@@ -2651,7 +2867,14 @@
     "designGroupId": "NICE-1128-539",
     "homeRepresentative": false,
     "variantColor": "와인",
-    "color": "와인"
+    "color": "와인",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T540",
@@ -2739,7 +2962,14 @@
     "designGroupId": "NICE-1128-539",
     "homeRepresentative": true,
     "variantColor": "블랙",
-    "color": "블랙"
+    "color": "블랙",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T529",
@@ -2827,7 +3057,14 @@
     "designGroupId": "NICE-1128-529",
     "homeRepresentative": false,
     "variantColor": "크림",
-    "color": "크림"
+    "color": "크림",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T530",
@@ -2915,7 +3152,14 @@
     "designGroupId": "NICE-1128-529",
     "homeRepresentative": true,
     "variantColor": "블랙",
-    "color": "블랙"
+    "color": "블랙",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T531",
@@ -3001,7 +3245,14 @@
     "designGroupId": "NICE-1128-531",
     "homeRepresentative": true,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T532",
@@ -3087,7 +3338,14 @@
     "designGroupId": "NICE-1128-531",
     "homeRepresentative": false,
     "variantColor": "그레이",
-    "color": "그레이"
+    "color": "그레이",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T491",
@@ -3173,7 +3431,14 @@
     "designGroupId": "NICE-1128-491",
     "homeRepresentative": false,
     "variantColor": "라벤더",
-    "color": "라벤더"
+    "color": "라벤더",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T492",
@@ -3259,7 +3524,14 @@
     "designGroupId": "NICE-1128-491",
     "homeRepresentative": true,
     "variantColor": "딥블루",
-    "color": "딥블루"
+    "color": "딥블루",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T465",
@@ -3347,7 +3619,13 @@
       "티아라"
     ],
     "desc": "아이보리 펀칭니트탑 블랙 미니스커트 투피스입니다.",
-    "description": "아이보리 펀칭니트탑 블랙 미니스커트 투피스입니다."
+    "description": "아이보리 펀칭니트탑 블랙 미니스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T466",
@@ -3435,7 +3713,13 @@
       "티아라"
     ],
     "desc": "블랙 시스루레이스탑 베이지 미니스커트 투피스입니다.",
-    "description": "블랙 시스루레이스탑 베이지 미니스커트 투피스입니다."
+    "description": "블랙 시스루레이스탑 베이지 미니스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T467",
@@ -3547,7 +3831,13 @@
     "designGroupId": "NICE-1128-467",
     "homeRepresentative": true,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "sizeReferenceNote": "맞춤 제작 문의: 재킷 44(XS)/77(L) · 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T468",
@@ -3654,7 +3944,13 @@
     "designGroupId": "NICE-1128-467",
     "homeRepresentative": false,
     "variantColor": "브라운",
-    "color": "브라운"
+    "color": "브라운",
+    "sizeReferenceNote": "맞춤 제작 문의: 재킷 44(XS)/77(L) · 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T469",
@@ -3766,7 +4062,13 @@
     "designGroupId": "NICE-1128-467",
     "homeRepresentative": false,
     "variantColor": "카멜",
-    "color": "카멜"
+    "color": "카멜",
+    "sizeReferenceNote": "맞춤 제작 문의: 재킷 44(XS)/77(L) · 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T470",
@@ -3858,7 +4160,13 @@
     "designGroupId": "NICE-1128-470",
     "homeRepresentative": true,
     "variantColor": "핑크",
-    "color": "핑크"
+    "color": "핑크",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T471",
@@ -3946,7 +4254,13 @@
       "티아라"
     ],
     "desc": "블랙 리본니트탑 아이보리 플리츠스커트 투피스입니다.",
-    "description": "블랙 리본니트탑 아이보리 플리츠스커트 투피스입니다."
+    "description": "블랙 리본니트탑 아이보리 플리츠스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T472",
@@ -4038,7 +4352,13 @@
     "designGroupId": "NICE-1128-470",
     "homeRepresentative": false,
     "variantColor": "스카이블루",
-    "color": "스카이블루"
+    "color": "스카이블루",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T473",
@@ -4126,7 +4446,13 @@
       "티아라"
     ],
     "desc": "아이보리 스퀘어넥 니트탑 베이지 벨트스커트 투피스입니다.",
-    "description": "아이보리 스퀘어넥 니트탑 베이지 벨트스커트 투피스입니다."
+    "description": "아이보리 스퀘어넥 니트탑 베이지 벨트스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T474",
@@ -4214,7 +4540,13 @@
       "티아라"
     ],
     "desc": "브라운 스퀘어넥 니트탑 랩벨트 미니스커트 투피스입니다.",
-    "description": "브라운 스퀘어넥 니트탑 랩벨트 미니스커트 투피스입니다."
+    "description": "브라운 스퀘어넥 니트탑 랩벨트 미니스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T475",
@@ -4302,7 +4634,13 @@
       "티아라"
     ],
     "desc": "블랙 버튼니트탑 벨트 미니스커트 투피스입니다.",
-    "description": "블랙 버튼니트탑 벨트 미니스커트 투피스입니다."
+    "description": "블랙 버튼니트탑 벨트 미니스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T476",
@@ -4390,7 +4728,13 @@
       "티아라"
     ],
     "desc": "아이보리 리본니트탑 블랙 플리츠스커트 투피스입니다.",
-    "description": "아이보리 리본니트탑 블랙 플리츠스커트 투피스입니다."
+    "description": "아이보리 리본니트탑 블랙 플리츠스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T477",
@@ -4478,7 +4822,13 @@
       "티아라"
     ],
     "desc": "핑크 리본니트탑 플리츠스커트 투피스입니다.",
-    "description": "핑크 리본니트탑 플리츠스커트 투피스입니다."
+    "description": "핑크 리본니트탑 플리츠스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T478",
@@ -4568,7 +4918,13 @@
       "티아라"
     ],
     "desc": "아이보리 슬림니트탑 브라운 플리츠스커트 투피스입니다.",
-    "description": "아이보리 슬림니트탑 브라운 플리츠스커트 투피스입니다."
+    "description": "아이보리 슬림니트탑 브라운 플리츠스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T479",
@@ -4656,7 +5012,13 @@
       "티아라"
     ],
     "desc": "블랙 레이스업 니트탑 아이보리 미니스커트 투피스입니다.",
-    "description": "블랙 레이스업 니트탑 아이보리 미니스커트 투피스입니다."
+    "description": "블랙 레이스업 니트탑 아이보리 미니스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T480",
@@ -4769,7 +5131,14 @@
     "designGroupId": "NICE-1128-480",
     "homeRepresentative": true,
     "variantColor": "베이지",
-    "color": "베이지"
+    "color": "베이지",
+    "sizeComponents": "재킷 55(S) / 66(M) · 원피스 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 재킷 44(XS)/77(L) · 원피스 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T481",
@@ -4877,7 +5246,14 @@
     "designGroupId": "NICE-1128-480",
     "homeRepresentative": false,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "sizeComponents": "재킷 55(S) / 66(M) · 원피스 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 재킷 44(XS)/77(L) · 원피스 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T482",
@@ -4985,7 +5361,14 @@
     "designGroupId": "NICE-1128-480",
     "homeRepresentative": false,
     "variantColor": "네이비",
-    "color": "네이비"
+    "color": "네이비",
+    "sizeComponents": "재킷 55(S) / 66(M) · 원피스 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 재킷 44(XS)/77(L) · 원피스 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T483",
@@ -5098,7 +5481,14 @@
     "designGroupId": "NICE-1128-480",
     "homeRepresentative": false,
     "variantColor": "핑크",
-    "color": "핑크"
+    "color": "핑크",
+    "sizeComponents": "재킷 55(S) / 66(M) · 원피스 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 재킷 44(XS)/77(L) · 원피스 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T484",
@@ -5176,7 +5566,13 @@
       "티아라"
     ],
     "desc": "아이보리 트위드 슬리브리스 미니원피스입니다.",
-    "description": "아이보리 트위드 슬리브리스 미니원피스입니다."
+    "description": "아이보리 트위드 슬리브리스 미니원피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T485",
@@ -5251,7 +5647,12 @@
     "designGroupId": "NICE-1128-485",
     "homeRepresentative": true,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": ""
+    }
   },
   {
     "code": "T486",
@@ -5336,7 +5737,12 @@
     "designGroupId": "NICE-1128-485",
     "homeRepresentative": false,
     "variantColor": "핑크",
-    "color": "핑크"
+    "color": "핑크",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": ""
+    }
   },
   {
     "code": "T509",
@@ -5423,7 +5829,14 @@
     "designGroupId": "NICE-1128-509",
     "homeRepresentative": true,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS) · 스커트 44(XS)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T510",
@@ -5510,7 +5923,14 @@
     "designGroupId": "NICE-1128-509",
     "homeRepresentative": false,
     "variantColor": "핑크",
-    "color": "핑크"
+    "color": "핑크",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS) · 스커트 44(XS)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T511",
@@ -5598,7 +6018,14 @@
       "티아라"
     ],
     "desc": "아이보리 시스루니트탑 체크 미니스커트 투피스입니다.",
-    "description": "아이보리 시스루니트탑 체크 미니스커트 투피스입니다."
+    "description": "아이보리 시스루니트탑 체크 미니스커트 투피스입니다.",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS)/77(L) · 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T512",
@@ -5686,7 +6113,14 @@
       "티아라"
     ],
     "desc": "블랙 레이스숄더탑 체크버튼 미니스커트 투피스입니다.",
-    "description": "블랙 레이스숄더탑 체크버튼 미니스커트 투피스입니다."
+    "description": "블랙 레이스숄더탑 체크버튼 미니스커트 투피스입니다.",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS)/77(L) · 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T513",
@@ -5779,7 +6213,13 @@
       "티아라"
     ],
     "desc": "민트 트위드 골드버튼 미니원피스입니다.",
-    "description": "민트 트위드 골드버튼 미니원피스입니다."
+    "description": "민트 트위드 골드버튼 미니원피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T514",
@@ -5876,7 +6316,13 @@
     "designGroupId": "NICE-1128-514",
     "homeRepresentative": false,
     "variantColor": "베이지",
-    "color": "베이지"
+    "color": "베이지",
+    "sizeReferenceNote": "맞춤 제작 문의: 팬츠 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T515",
@@ -5963,7 +6409,13 @@
     "designGroupId": "NICE-1128-514",
     "homeRepresentative": true,
     "variantColor": "블랙",
-    "color": "블랙"
+    "color": "블랙",
+    "sizeReferenceNote": "맞춤 제작 문의: 팬츠 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T516",
@@ -6050,7 +6502,14 @@
     "designGroupId": "NICE-1128-516",
     "homeRepresentative": true,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS) · 스커트 44(XS)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T517",
@@ -6139,7 +6598,14 @@
     "designGroupId": "NICE-1128-516",
     "homeRepresentative": false,
     "variantColor": "카멜",
-    "color": "카멜"
+    "color": "카멜",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS) · 스커트 44(XS)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T518",
@@ -6224,7 +6690,14 @@
       "티아라"
     ],
     "desc": "브라운 스퀘어넥 니트 플레어 투피스입니다.",
-    "description": "브라운 스퀘어넥 니트 플레어 투피스입니다."
+    "description": "브라운 스퀘어넥 니트 플레어 투피스입니다.",
+    "sizeComponents": "상의 55(S) / 66(M) · 스커트 55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS) · 스커트 44(XS)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T519",
@@ -6316,7 +6789,12 @@
     "designGroupId": "NICE-1128-519",
     "homeRepresentative": true,
     "variantColor": "베이지",
-    "color": "베이지"
+    "color": "베이지",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": ""
+    }
   },
   {
     "code": "T520",
@@ -6403,7 +6881,12 @@
     "designGroupId": "NICE-1128-519",
     "homeRepresentative": false,
     "variantColor": "브라운",
-    "color": "브라운"
+    "color": "브라운",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": ""
+    }
   },
   {
     "code": "T521",
@@ -6491,7 +6974,13 @@
       "티아라"
     ],
     "desc": "아이보리 레이스넥 니트탑 블랙 미니스커트 투피스입니다.",
-    "description": "아이보리 레이스넥 니트탑 블랙 미니스커트 투피스입니다."
+    "description": "아이보리 레이스넥 니트탑 블랙 미니스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS)/77(L) · 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T522",
@@ -6579,7 +7068,13 @@
       "티아라"
     ],
     "desc": "브라운 레이스시스루탑 아이보리 미니스커트 투피스입니다.",
-    "description": "브라운 레이스시스루탑 아이보리 미니스커트 투피스입니다."
+    "description": "브라운 레이스시스루탑 아이보리 미니스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 상의 44(XS)/77(L) · 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T523",
@@ -6667,7 +7162,13 @@
       "티아라"
     ],
     "desc": "아이보리 더블버튼 재킷 플리츠스커트 투피스입니다.",
-    "description": "아이보리 더블버튼 재킷 플리츠스커트 투피스입니다."
+    "description": "아이보리 더블버튼 재킷 플리츠스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T524",
@@ -6755,7 +7256,13 @@
       "티아라"
     ],
     "desc": "블랙 화이트카라 재킷 플리츠스커트 투피스입니다.",
-    "description": "블랙 화이트카라 재킷 플리츠스커트 투피스입니다."
+    "description": "블랙 화이트카라 재킷 플리츠스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T525",
@@ -6843,7 +7350,13 @@
       "티아라"
     ],
     "desc": "블랙 화이트리본 재킷 플리츠스커트 투피스입니다.",
-    "description": "블랙 화이트리본 재킷 플리츠스커트 투피스입니다."
+    "description": "블랙 화이트리본 재킷 플리츠스커트 투피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T526",
@@ -6930,7 +7443,13 @@
     "designGroupId": "NICE-1128-526",
     "homeRepresentative": true,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T527",
@@ -7017,7 +7536,13 @@
     "designGroupId": "NICE-1128-526",
     "homeRepresentative": false,
     "variantColor": "핑크",
-    "color": "핑크"
+    "color": "핑크",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T528",
@@ -7104,7 +7629,13 @@
     "designGroupId": "NICE-1128-526",
     "homeRepresentative": false,
     "variantColor": "베이지",
-    "color": "베이지"
+    "color": "베이지",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T553",
@@ -7197,7 +7728,12 @@
       "티아라"
     ],
     "desc": "스카이블루 카라 크롭니트 팬츠 투피스입니다.",
-    "description": "스카이블루 카라 크롭니트 팬츠 투피스입니다."
+    "description": "스카이블루 카라 크롭니트 팬츠 투피스입니다.",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T554",
@@ -7290,7 +7826,12 @@
       "티아라"
     ],
     "desc": "그레이 후드 크롭니트 팬츠 투피스입니다.",
-    "description": "그레이 후드 크롭니트 팬츠 투피스입니다."
+    "description": "그레이 후드 크롭니트 팬츠 투피스입니다.",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T555",
@@ -7377,7 +7918,13 @@
     "designGroupId": "NICE-1128-555",
     "homeRepresentative": false,
     "variantColor": "더스티핑크",
-    "color": "더스티핑크"
+    "color": "더스티핑크",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T556",
@@ -7464,7 +8011,13 @@
     "designGroupId": "NICE-1128-555",
     "homeRepresentative": true,
     "variantColor": "브라운",
-    "color": "브라운"
+    "color": "브라운",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T557",
@@ -7551,7 +8104,12 @@
     "designGroupId": "NICE-1128-557",
     "homeRepresentative": false,
     "variantColor": "그레이",
-    "color": "그레이"
+    "color": "그레이",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": ""
+    }
   },
   {
     "code": "T558",
@@ -7638,7 +8196,12 @@
     "designGroupId": "NICE-1128-557",
     "homeRepresentative": true,
     "variantColor": "네이비",
-    "color": "네이비"
+    "color": "네이비",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": ""
+    }
   },
   {
     "code": "T559",
@@ -7725,7 +8288,13 @@
     "designGroupId": "NICE-1128-559",
     "homeRepresentative": false,
     "variantColor": "베이지",
-    "color": "베이지"
+    "color": "베이지",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T560",
@@ -7812,7 +8381,13 @@
     "designGroupId": "NICE-1128-559",
     "homeRepresentative": true,
     "variantColor": "네이비",
-    "color": "네이비"
+    "color": "네이비",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T561",
@@ -7901,7 +8476,13 @@
     "designGroupId": "NICE-1128-561",
     "homeRepresentative": false,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T562",
@@ -7990,7 +8571,13 @@
     "designGroupId": "NICE-1128-561",
     "homeRepresentative": true,
     "variantColor": "블랙",
-    "color": "블랙"
+    "color": "블랙",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T563",
@@ -8077,7 +8664,12 @@
     "designGroupId": "NICE-1128-563",
     "homeRepresentative": true,
     "variantColor": "베이지",
-    "color": "베이지"
+    "color": "베이지",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": ""
+    }
   },
   {
     "code": "T564",
@@ -8164,7 +8756,12 @@
     "designGroupId": "NICE-1128-563",
     "homeRepresentative": false,
     "variantColor": "카키",
-    "color": "카키"
+    "color": "카키",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": ""
+    }
   },
   {
     "code": "T565",
@@ -8262,7 +8859,13 @@
       "티아라"
     ],
     "desc": "그레이체크 벨티드 재킷 미니원피스입니다.",
-    "description": "그레이체크 벨티드 재킷 미니원피스입니다."
+    "description": "그레이체크 벨티드 재킷 미니원피스입니다.",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T566",
@@ -8349,7 +8952,13 @@
     "designGroupId": "NICE-1128-566",
     "homeRepresentative": true,
     "variantColor": "베이지",
-    "color": "베이지"
+    "color": "베이지",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T567",
@@ -8441,7 +9050,13 @@
     "designGroupId": "NICE-1128-566",
     "homeRepresentative": false,
     "variantColor": "모카",
-    "color": "모카"
+    "color": "모카",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T568",
@@ -8533,7 +9148,12 @@
     "designGroupId": "NICE-1128-568",
     "homeRepresentative": true,
     "variantColor": "베이지",
-    "color": "베이지"
+    "color": "베이지",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": ""
+    }
   },
   {
     "code": "T569",
@@ -8620,7 +9240,12 @@
     "designGroupId": "NICE-1128-568",
     "homeRepresentative": false,
     "variantColor": "브라운",
-    "color": "브라운"
+    "color": "브라운",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": ""
+    }
   },
   {
     "code": "T570",
@@ -8709,7 +9334,13 @@
     "designGroupId": "NICE-1128-570",
     "homeRepresentative": false,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T571",
@@ -8798,7 +9429,13 @@
     "designGroupId": "NICE-1128-570",
     "homeRepresentative": true,
     "variantColor": "블랙",
-    "color": "블랙"
+    "color": "블랙",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T572",
@@ -8890,7 +9527,13 @@
     "designGroupId": "NICE-1128-572",
     "homeRepresentative": false,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T573",
@@ -8982,7 +9625,13 @@
     "designGroupId": "NICE-1128-572",
     "homeRepresentative": false,
     "variantColor": "스카이블루",
-    "color": "스카이블루"
+    "color": "스카이블루",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T574",
@@ -9074,7 +9723,13 @@
     "designGroupId": "NICE-1128-572",
     "homeRepresentative": true,
     "variantColor": "블랙",
-    "color": "블랙"
+    "color": "블랙",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T575",
@@ -9166,7 +9821,13 @@
     "designGroupId": "NICE-1128-572",
     "homeRepresentative": false,
     "variantColor": "핑크",
-    "color": "핑크"
+    "color": "핑크",
+    "sizeReferenceNote": "맞춤 제작 문의: 스커트 44(XS)/77(L)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "하의 55(S)"
+    }
   },
   {
     "code": "T489",
@@ -9254,7 +9915,14 @@
     "designGroupId": "NICE-1128-489",
     "homeRepresentative": true,
     "variantColor": "아이보리",
-    "color": "아이보리"
+    "color": "아이보리",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T490",
@@ -9342,6 +10010,13 @@
     "designGroupId": "NICE-1128-489",
     "homeRepresentative": false,
     "variantColor": "네이비",
-    "color": "네이비"
+    "color": "네이비",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   }
 ]
