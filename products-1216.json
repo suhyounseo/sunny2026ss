@@ -90,7 +90,13 @@
     "variantColor": "아이보리",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T645",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T646",
@@ -183,7 +189,13 @@
     "variantColor": "블랙",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T645",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T647",
@@ -276,7 +288,13 @@
     "variantColor": "아이보리",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T647",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T648",
@@ -369,7 +387,13 @@
     "variantColor": "블랙",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T647",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T649",
@@ -462,7 +486,13 @@
     "variantColor": "아이보리",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T649",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T650",
@@ -555,7 +585,13 @@
     "variantColor": "블랙",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T649",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T607",
@@ -648,7 +684,13 @@
     "variantColor": "베이지",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T607",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T608",
@@ -741,7 +783,13 @@
     "variantColor": "블랙",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T607",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T615",
@@ -839,7 +887,14 @@
     "color": "아이보리·블랙",
     "variantColor": "아이보리·블랙",
     "designGroupId": "NICE-1216-T615",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "sizeComponents": "상의 55(S) / 66(M) · 하의 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T616",
@@ -937,7 +992,14 @@
     "color": "블랙·아이보리",
     "variantColor": "블랙·아이보리",
     "designGroupId": "NICE-1216-T615",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "sizeComponents": "상의 55(S) / 66(M) · 하의 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T617",
@@ -1033,7 +1095,13 @@
     "desc": "아가일 패턴 상의와 여러 단의 프릴 스커트, 벨트 스타일링이 조화를 이루는 디자인.",
     "description": "아가일 패턴 상의와 여러 단의 프릴 스커트, 벨트 스타일링이 조화를 이루는 디자인.",
     "color": "그레이·블랙",
-    "variantColor": "그레이·블랙"
+    "variantColor": "그레이·블랙",
+    "sizeComponents": "상의 FREE · 하의 55(S) / 66(M)",
+    "size": "상의 FREE / 하의 S·M",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T651",
@@ -1126,7 +1194,13 @@
     "variantColor": "아이보리",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T651",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T652",
@@ -1219,7 +1293,13 @@
     "variantColor": "블랙",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T651",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T653",
@@ -1322,7 +1402,13 @@
     "color": "아이보리",
     "variantColor": "아이보리",
     "designGroupId": "NICE-1216-T653",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "sizeComponents": "상의 FREE · 하의 55(S) / 66(M)",
+    "size": "상의 FREE / 하의 S·M",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T654",
@@ -1430,7 +1516,13 @@
     "color": "블랙",
     "variantColor": "블랙",
     "designGroupId": "NICE-1216-T653",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "sizeComponents": "상의 FREE · 하의 55(S) / 66(M)",
+    "size": "상의 FREE / 하의 S·M",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T613",
@@ -1523,7 +1615,14 @@
     "color": "아이보리·블랙",
     "variantColor": "아이보리·블랙",
     "designGroupId": "NICE-1216-T613",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "sizeComponents": "상의 55(S) / 66(M) · 하의 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T614",
@@ -1616,7 +1715,14 @@
     "color": "블랙·아이보리",
     "variantColor": "블랙·아이보리",
     "designGroupId": "NICE-1216-T613",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "sizeComponents": "상의 55(S) / 66(M) · 하의 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T634",
@@ -1707,7 +1813,13 @@
     "description": "가는 어깨끈과 오프숄더, 허리 금속 장식에 짧은 안쪽 스커트와 긴 시스루 밑단이 대비되는 디자인.",
     "color": "블랙",
     "variantColor": "블랙",
-    "originLabel": "국산"
+    "originLabel": "국산",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T635",
@@ -1800,7 +1912,13 @@
     "variantColor": "아이보리",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T635",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T636",
@@ -1893,7 +2011,13 @@
     "variantColor": "블랙",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T635",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T641",
@@ -1986,7 +2110,13 @@
     "variantColor": "핑크",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T641",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T642",
@@ -2079,7 +2209,13 @@
     "variantColor": "블랙",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T641",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T643",
@@ -2173,7 +2309,13 @@
     "variantColor": "아이보리",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T643",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T644",
@@ -2267,7 +2409,13 @@
     "variantColor": "와인",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T643",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T637",
@@ -2361,7 +2509,14 @@
     "variantColor": "아이보리·블랙",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T637",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "sizeComponents": "상의 55(S) / 66(M) · 하의 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T638",
@@ -2455,7 +2610,14 @@
     "variantColor": "블랙·와인",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T637",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "sizeComponents": "상의 55(S) / 66(M) · 하의 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T639",
@@ -2549,7 +2711,14 @@
     "variantColor": "아이보리·브라운",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T639",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "sizeComponents": "상의 55(S) / 66(M) · 하의 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T640",
@@ -2643,7 +2812,14 @@
     "variantColor": "블랙",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T639",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "sizeComponents": "상의 55(S) / 66(M) · 하의 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T611",
@@ -2741,7 +2917,13 @@
     "variantColor": "아이보리",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T611",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T612",
@@ -2829,7 +3011,13 @@
     "variantColor": "와인",
     "originLabel": "국산",
     "designGroupId": "NICE-1216-T611",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T588",
@@ -2926,7 +3114,13 @@
     "color": "와인",
     "variantColor": "와인",
     "designGroupId": "NICE-1216-T588",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T589",
@@ -3018,7 +3212,9 @@
     "color": "베이지",
     "variantColor": "베이지",
     "designGroupId": "NICE-1216-T588",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "동일 디자인의 다른 컬러 기준이며 주문 전 문의 바랍니다."
   },
   {
     "code": "T590",
@@ -3110,7 +3306,9 @@
     "color": "네이비",
     "variantColor": "네이비",
     "designGroupId": "NICE-1216-T588",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "동일 디자인의 다른 컬러 기준이며 주문 전 문의 바랍니다."
   },
   {
     "code": "T591",
@@ -3214,7 +3412,13 @@
     "variantColor": "아이보리",
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T591",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T592",
@@ -3313,7 +3517,13 @@
     "variantColor": "핑크베이지",
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T591",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T593",
@@ -3412,7 +3622,13 @@
     "variantColor": "그레이브라운",
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T591",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T594",
@@ -3506,7 +3722,13 @@
     "variantColor": "아이보리",
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T594",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T595",
@@ -3600,7 +3822,13 @@
     "variantColor": "핑크",
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T594",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T596",
@@ -3692,7 +3920,13 @@
     "color": "아이보리",
     "variantColor": "아이보리",
     "designGroupId": "NICE-1216-T596",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T597",
@@ -3784,7 +4018,13 @@
     "color": "핑크",
     "variantColor": "핑크",
     "designGroupId": "NICE-1216-T596",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T598",
@@ -3876,7 +4116,13 @@
     "color": "소라",
     "variantColor": "소라",
     "designGroupId": "NICE-1216-T596",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T599",
@@ -3976,7 +4222,11 @@
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T599",
     "homeRepresentative": true,
-    "size": "FREE"
+    "size": "FREE",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T600",
@@ -4076,7 +4326,11 @@
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T599",
     "homeRepresentative": false,
-    "size": "FREE"
+    "size": "FREE",
+    "modelReference": {
+      "height": 167,
+      "weight": 50
+    }
   },
   {
     "code": "T601",
@@ -4174,7 +4428,9 @@
     "color": "화이트·옐로우",
     "variantColor": "화이트·옐로우",
     "designGroupId": "NICE-1216-T601",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "sizeComponents": "상의 55(S) / 66(M) · 하의 55(S) / 66(M)",
+    "size": "55(S) / 66(M)"
   },
   {
     "code": "T602",
@@ -4272,7 +4528,13 @@
     "color": "화이트·네이비",
     "variantColor": "화이트·네이비",
     "designGroupId": "NICE-1216-T601",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T603",
@@ -4370,7 +4632,13 @@
     "color": "핑크·베이지",
     "variantColor": "핑크·베이지",
     "designGroupId": "NICE-1216-T601",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T604",
@@ -4468,7 +4736,13 @@
     "color": "핑크·레드",
     "variantColor": "핑크·레드",
     "designGroupId": "NICE-1216-T601",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T605",
@@ -4561,7 +4835,13 @@
     "color": "아이보리",
     "variantColor": "아이보리",
     "designGroupId": "NICE-1216-T605",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T606",
@@ -4659,7 +4939,13 @@
     "color": "블랙",
     "variantColor": "블랙",
     "designGroupId": "NICE-1216-T605",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T618",
@@ -4775,7 +5061,12 @@
     "desc": "격자 느낌의 복슬한 베스트와 허리 벨트, 밝은 긴팔 상의 및 쇼츠를 매치한 디자인.",
     "description": "격자 느낌의 복슬한 베스트와 허리 벨트, 밝은 긴팔 상의 및 쇼츠를 매치한 디자인.",
     "color": "아이보리",
-    "variantColor": "아이보리"
+    "variantColor": "아이보리",
+    "size": "FREE",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T619",
@@ -4874,7 +5165,13 @@
     "variantColor": "아이보리·브라운",
     "originLabel": "상의: 문의 / 하의: 수입",
     "designGroupId": "NICE-1216-T619",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "sizeComponents": "상의 FREE · 하의 55(S) / 66(M)",
+    "size": "상의 FREE / 하의 S·M",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T620",
@@ -4973,7 +5270,13 @@
     "variantColor": "그레이·블랙",
     "originLabel": "상의: 문의 / 하의: 수입",
     "designGroupId": "NICE-1216-T619",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "sizeComponents": "상의 FREE · 하의 55(S) / 66(M)",
+    "size": "상의 FREE / 하의 S·M",
+    "modelReference": {
+      "height": 167,
+      "weight": 50
+    }
   },
   {
     "code": "T621",
@@ -5067,7 +5370,13 @@
     "variantColor": "브라운",
     "originLabel": "상의: 문의 / 하의: 수입",
     "designGroupId": "NICE-1216-T619",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "sizeComponents": "상의 FREE · 하의 55(S) / 66(M)",
+    "size": "상의 FREE / 하의 S·M",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T623",
@@ -5159,7 +5468,13 @@
     "color": "화이트",
     "variantColor": "화이트",
     "designGroupId": "NICE-1216-T623",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T624",
@@ -5251,7 +5566,13 @@
     "color": "블랙",
     "variantColor": "블랙",
     "designGroupId": "NICE-1216-T623",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T625",
@@ -5355,7 +5676,12 @@
     "variantColor": "아이보리·블랙",
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T625",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "FREE",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T626",
@@ -5459,7 +5785,12 @@
     "variantColor": "핑크·블랙",
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T625",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "FREE",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T627",
@@ -5551,7 +5882,13 @@
     "color": "샴페인",
     "variantColor": "샴페인",
     "designGroupId": "NICE-1216-T627",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T628",
@@ -5643,7 +5980,13 @@
     "color": "레드",
     "variantColor": "레드",
     "designGroupId": "NICE-1216-T627",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T629",
@@ -5735,7 +6078,13 @@
     "color": "브라운",
     "variantColor": "브라운",
     "designGroupId": "NICE-1216-T627",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T630",
@@ -5827,7 +6176,13 @@
     "color": "블랙",
     "variantColor": "블랙",
     "designGroupId": "NICE-1216-T627",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T631",
@@ -5920,7 +6275,12 @@
     "variantColor": "핑크",
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T631",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "FREE",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T632",
@@ -6013,7 +6373,12 @@
     "variantColor": "브라운",
     "originLabel": "수입",
     "designGroupId": "NICE-1216-T631",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "FREE",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T655",
@@ -6110,7 +6475,13 @@
     "description": "배색 스트라이프 카라 상의와 버튼 및 체인 장식의 밝은 미니 스커트 조합.",
     "color": "아이보리·블랙",
     "variantColor": "아이보리·블랙",
-    "originLabel": "상의: 수입 / 하의: 문의"
+    "originLabel": "상의: 수입 / 하의: 문의",
+    "sizeComponents": "상의 FREE · 하의 55(S) / 66(M)",
+    "size": "상의 FREE / 하의 S·M",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T656",
@@ -6207,7 +6578,13 @@
     "description": "밝은 브이넥 버튼 상의에 체인과 버튼 장식의 블랙 미니 스커트를 매치한 디자인.",
     "color": "베이지·블랙",
     "variantColor": "베이지·블랙",
-    "originLabel": "상의: 수입 / 하의: 문의"
+    "originLabel": "상의: 수입 / 하의: 문의",
+    "sizeComponents": "상의 FREE · 하의 55(S) / 66(M)",
+    "size": "상의 FREE / 하의 S·M",
+    "modelReference": {
+      "height": 167,
+      "weight": 50
+    }
   },
   {
     "code": "T657",
@@ -6309,7 +6686,10 @@
     "color": "소라",
     "variantColor": "소라",
     "designGroupId": "NICE-1216-T657",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "sizeComponents": "자켓 55(S) / 66(M) · 원피스 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "sizeReferenceNote": "동일 디자인의 다른 컬러 기준이며 주문 전 문의 바랍니다."
   },
   {
     "code": "T658",
@@ -6411,7 +6791,14 @@
     "color": "블랙",
     "variantColor": "블랙",
     "designGroupId": "NICE-1216-T657",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "sizeComponents": "자켓 55(S) / 66(M) · 원피스 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T659",
@@ -6509,7 +6896,14 @@
     "color": "블랙·아이보리",
     "variantColor": "블랙·아이보리",
     "originLabel": "수입",
-    "componentPriceText": "상의 63,000원 / 스커트 59,000원"
+    "componentPriceText": "상의 63,000원 / 스커트 59,000원",
+    "sizeComponents": "상의 55(S) / 66(M) · 하의 55(S) / 66(M)",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T660",
@@ -6612,7 +7006,13 @@
     "color": "아이보리·그레이",
     "variantColor": "아이보리·그레이",
     "designGroupId": "NICE-1216-T660",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "sizeComponents": "상의 FREE · 하의 55(S) / 66(M)",
+    "size": "상의 FREE / 하의 S·M",
+    "modelReference": {
+      "height": 167,
+      "weight": 50
+    }
   },
   {
     "code": "T661",
@@ -6710,7 +7110,13 @@
     "color": "브라운",
     "variantColor": "브라운",
     "designGroupId": "NICE-1216-T660",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "sizeComponents": "상의 FREE · 하의 55(S) / 66(M)",
+    "size": "상의 FREE / 하의 S·M",
+    "modelReference": {
+      "height": 165,
+      "weight": 48
+    }
   },
   {
     "code": "T662",
@@ -6813,7 +7219,8 @@
     "color": "아이보리",
     "variantColor": "아이보리",
     "designGroupId": "NICE-1216-T662",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)"
   },
   {
     "code": "T663",
@@ -6911,7 +7318,13 @@
     "color": "핑크",
     "variantColor": "핑크",
     "designGroupId": "NICE-1216-T662",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T664",
@@ -7009,7 +7422,13 @@
     "color": "소라",
     "variantColor": "소라",
     "designGroupId": "NICE-1216-T662",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T665",
@@ -7112,7 +7531,13 @@
     "color": "베이지",
     "variantColor": "베이지",
     "designGroupId": "NICE-1216-T662",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T667",
@@ -7208,7 +7633,13 @@
     "desc": "반소매 하이넥 상의에 넓은 벨트 장식과 비대칭 랩 밑단의 스커트를 매치한 디자인.",
     "description": "반소매 하이넥 상의에 넓은 벨트 장식과 비대칭 랩 밑단의 스커트를 매치한 디자인.",
     "color": "브라운",
-    "variantColor": "브라운"
+    "variantColor": "브라운",
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T668",
@@ -7300,7 +7731,8 @@
     "color": "화이트",
     "variantColor": "화이트",
     "designGroupId": "NICE-1216-T668",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)"
   },
   {
     "code": "T669",
@@ -7392,7 +7824,13 @@
     "color": "골드베이지",
     "variantColor": "골드베이지",
     "designGroupId": "NICE-1216-T668",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T670",
@@ -7484,7 +7922,13 @@
     "color": "블랙",
     "variantColor": "블랙",
     "designGroupId": "NICE-1216-T668",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T671",
@@ -7582,7 +8026,13 @@
     "color": "화이트",
     "variantColor": "화이트",
     "designGroupId": "NICE-1216-T671",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T672",
@@ -7675,7 +8125,8 @@
     "color": "핑크",
     "variantColor": "핑크",
     "designGroupId": "NICE-1216-T671",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)"
   },
   {
     "code": "T673",
@@ -7773,7 +8224,13 @@
     "color": "블랙",
     "variantColor": "블랙",
     "designGroupId": "NICE-1216-T671",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T609",
@@ -7865,7 +8322,13 @@
     "color": "아이보리",
     "variantColor": "아이보리",
     "designGroupId": "NICE-1216-T609",
-    "homeRepresentative": true
+    "homeRepresentative": true,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 165,
+      "weight": 48,
+      "wearing": "55(S)"
+    }
   },
   {
     "code": "T610",
@@ -7957,6 +8420,12 @@
     "color": "블랙",
     "variantColor": "블랙",
     "designGroupId": "NICE-1216-T609",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M)",
+    "modelReference": {
+      "height": 167,
+      "weight": 50,
+      "wearing": "55(S)"
+    }
   }
 ]

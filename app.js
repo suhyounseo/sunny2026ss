@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_showroom_20261218_1';
+const VERSION = 'nice_showroom_20261218_2';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -1638,6 +1638,7 @@ function specCells(p) {
   const baseItems = [
     [t('color'), displayColors(p) || t('ask')],
     [t('size'), simpleSize(p)],
+    [({ko:'구성별 사이즈',en:'Component sizes',zh:'分件尺码',ja:'アイテム別サイズ'}[LANG] || '구성별 사이즈'), safeText(p.sizeComponents)],
     [t('fabric'), safeText(localizedProductValue(p, 'fabric'))],
     [({ko:'원산지',en:'Origin',zh:'产地',ja:'原産地'}[LANG] || '원산지'), safeText(p.originLabel)]
   ];
@@ -3084,6 +3085,9 @@ function openDetail(code) {
         ${specCells(p)}
       </div>
       ${sizeGuideBlock(p)}
+      ${p.sizeReferenceNote ? `<p class="common-note">${safeText(p.sizeReferenceNote)}</p>` : ''}
+      ${p.modelReference ? `<div class="box wear-guide"><b>${({ko:'참고 모델 착용 정보',en:'Reference model fit',zh:'参考模特试穿信息',ja:'参考モデル着用情報'}[LANG] || '참고 모델 착용 정보')}</b><p>${p.modelReference.height}cm / ${p.modelReference.weight}kg${p.modelReference.wearing ? ` · ${p.modelReference.wearing}${LANG === 'ko' ? ' 착용' : ''}` : ''}</p></div>` : ''}
+      ${p.sourceInfo === 'NICE_1216' && !p.fabric ? `<p class="common-note">${({ko:'정확한 실측, 소재 혼용률 및 착용 특성(안감·신축성·비침 등)은 문의해 주세요.',en:'Please enquire for exact measurements, fabric composition, lining, stretch and transparency.',zh:'详细实测、面料成分、里衬及弹性等请咨询。',ja:'実寸・素材混率・裏地・伸縮性等はお問い合わせください。'}[LANG] || '')}</p>` : ''}
       ${wearInfoBlock(p)}
       ${productInfoImageBlock(p)}
       ${colorOptionsBlock(p)}
