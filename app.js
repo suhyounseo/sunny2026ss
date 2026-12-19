@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_showroom_20261219_2';
+const VERSION = 'nice_showroom_20261219_3';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -315,6 +315,7 @@ function applyProductOverrides(p) {
 }
 
 const PERMANENTLY_REMOVED_PRODUCT_CODES = new Set([
+  'T055', 'T056', 'T057', 'T058', // 2026-12-19 요청 삭제
   'TIA-S900', 'TIA-S901', 'TIA-S867', // 2026-12-19 티아라 단종 상품
   'S958', 'S957', 'S697', 'S698',
   'TIA-S808', 'TIA-S809', 'TIA-S810', 'TIA-S811',
