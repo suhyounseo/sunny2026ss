@@ -74,13 +74,19 @@
       "슬림핏",
       "딥핑크"
     ],
-    "size": "사이즈 문의",
+    "size": "55(S) / 66(M)",
     "modelReference": {
       "height": 167,
       "weight": 47,
       "wearing": "55(S)"
     },
-    "sizeReferenceNote": "사이즈 구성은 확인 후 안내해 드립니다."
+    "sizeReferenceNote": "맞춤 제작 문의: 44(XS) / 77(L) / 88(XL)",
+    "sizeTags": [
+      "55",
+      "66"
+    ],
+    "size77Available": true,
+    "size88Available": true
   },
   {
     "code": "ANC-5102",
