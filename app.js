@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_showroom_20261220_1';
+const VERSION = 'nice_showroom_20261220_2';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -2147,7 +2147,7 @@ function matchesSearch(p, rawSearch) {
   if (isManualSearchIncluded(p, rawSearch)) return true;
   const tiaraNameCodes = tiaraNameSearchCodes(rawSearch);
   if (tiaraNameCodes && tiaraNameCodes.includes(codeOf(p))) return true;
-  if (tiaraNameCodes && /^\s*(?:티아라|tiara)/i.test(rawSearch)) return false;
+  if (tiaraNameCodes && (/^\s*(?:티아라|tiara)/i.test(rawSearch) || /(?:^|\s)t\d{3}(?=\s|$)/i.test(rawSearch))) return false;
   if (/^앙크최\s*신상$/i.test(rawSearch)) return isCurrentAnkProduct(p);
   const supplierAlias = {
     '앙크': ['앙크', '앙크최', 'anc', 'ank'],
@@ -3287,7 +3287,7 @@ if (showroomHomeReturn) showroomHomeReturn.addEventListener('click', () => {
 });
 q.oninput = () => {
   const hasSearch = !!q.value.trim();
-  if (hasSearch && FILTER === 'HOME') FILTER = 'ALL';
+  if (hasSearch && (FILTER === 'HOME' || tiaraNameSearchCodes(q.value.trim())?.length)) FILTER = 'ALL';
   if (!hasSearch) FILTER = 'HOME';
   buildChips();
   render();
