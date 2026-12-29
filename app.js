@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_showroom_20261223_2';
+const VERSION = 'nice_showroom_20261229_1';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -1056,7 +1056,8 @@ const SILHOUETTE_1012_LUXURY_CODES = ['S1012001B', 'S1012001K', 'S1012001P', 'S1
 const SILHOUETTE_1012_LUXURY_SET = new Set(SILHOUETTE_1012_LUXURY_CODES);
 const SILHOUETTE_HOME_LUXURY_CODES = ['S92901V', 'S93001', 'S92902W'];
 const SILHOUETTE_HOME_LUXURY_SET = new Set(SILHOUETTE_HOME_LUXURY_CODES);
-const isLuxuryNew929Product = p => p.sourceInfo === 'NICE_1216' && p.supplier !== '티아라';
+const isDecemberNew = p => ['NICE_1229','NICE_1216'].includes(p.sourceInfo);
+const isLuxuryNew929Product = p => isDecemberNew(p) && p.supplier !== '티아라';
 const isSeptemberNewProduct = p => p.collection === 'SEPTEMBER_NEW' || hasTag(p, '9월신상');
 const isAugustNewProduct = p => p.collection === 'AUGUST_NEW' || hasTag(p, '8월신상');
 const isJulyNewProduct = p => p.collection === 'JULY_NEW' || hasTag(p, '7월신상');
@@ -1864,10 +1865,12 @@ function isWideSizeSupplier(p) {
 }
 function isSize77Available(p) {
   if (p.size77Available === true) return true;
+  if (p.sourceInfo === 'NICE_1229') return /(^|[^0-9])77([^0-9]|$)/.test(String(p.size || ''));
   if (isWideSizeSupplier(p)) return true;
   return (p.sizeTags || []).some(x => String(x) === '77') || /(^|[^0-9])77([^0-9]|$)/.test(String(p.size || p.sizeInfo || ''));
 }
 function isSize88Available(p) {
+  if (p.sourceInfo === 'NICE_1229') return p.size88Available === true || /(^|[^0-9])88([^0-9]|$)/.test(String(p.size || ''));
   if (isCurrentAnkProduct(p)) return false;
   if (p.size88Available === true) return true;
   if (isJessicaProduct(p) || isTiaraProduct(p)) return false;
@@ -1886,6 +1889,7 @@ function isWideSize(p) {
   return isSize77Available(p) && isSize88Available(p);
 }
 function hasExtendedSizeLeadTime(p) {
+  if (p.sourceInfo === 'NICE_1229') return false;
   return isWideSizeSupplier(p);
 }
 function isFittingAvailable(p) {
@@ -1916,6 +1920,7 @@ function isJessicaStoreStockProduct(p) {
 }
 function rankProduct(p) {
   let score = Number(p.priority || 0);
+  if (p.sourceInfo === 'NICE_1229') score += 85000;
   if (p.sourceInfo === 'NICE_1216') score += 65000;
   if (p.sourceInfo === 'JESSICA_WINTER_2026') score += 55000;
   if (p.sourceInfo === 'NICE_1107') score += 45000;
@@ -1944,7 +1949,7 @@ function sortNewBySupplierAndCode(list) {
   const supplierOrder = ['펄', '지나', '임마누엘', '티아라', '실루엣', '제시카', '앙크최', '지니', '세윤', '희야', '그레이스', '써니', '예스', '햅번'];
   const order = name => { const i = supplierOrder.indexOf(String(name || '').trim()); return i < 0 ? supplierOrder.length : i; };
   const codeNumber = p => { const m = String(codeOf(p)).match(/(\d+)(?!.*\d)/); return m ? Number(m[1]) : -1; };
-  return [...list].sort((a, b) => order(a.supplier) - order(b.supplier) || String(a.supplier || '').localeCompare(String(b.supplier || ''), 'ko') || codeNumber(b) - codeNumber(a) || codeOf(b).localeCompare(codeOf(a), 'ko'));
+  return [...list].sort((a, b) => Number(b.sourceInfo === 'NICE_1229') - Number(a.sourceInfo === 'NICE_1229') || order(a.supplier) - order(b.supplier) || String(a.supplier || '').localeCompare(String(b.supplier || ''), 'ko') || codeNumber(b) - codeNumber(a) || codeOf(b).localeCompare(codeOf(a), 'ko'));
 }
 // Jessica winter codes include JES-2609-25/26, so compare whole codes naturally.
 function sortJessicaWinter(items) {
@@ -2251,7 +2256,7 @@ function match(p) {
   else if (FILTER === 'BEST') f = NICE_PICK_CODES.includes(codeOf(p));
   else if (FILTER === 'COSTUME') f = isCostume(p);
   else if (FILTER === 'ANC_NEW') f = isCurrentAnkProduct(p);
-  else if (FILTER === 'TIARA_NEW') f = p.sourceInfo === 'NICE_1216' && p.supplier === '티아라';
+  else if (FILTER === 'TIARA_NEW') f = isDecemberNew(p) && p.supplier === '티아라';
   else if (FILTER === 'LUXURY_NEW') f = isLuxuryNew929Product(p);
   else if (STYLE_FILTER_TYPES[FILTER]) f = styleScores(p)[STYLE_FILTER_TYPES[FILTER]] >= STYLE_FILTER_THRESHOLD;
   else if (FILTER === 'MINI') f = p.category === 'MINI' || p.length === '미니' || hasTag(p, 'MINI');
@@ -2714,7 +2719,7 @@ function renderHome() {
   // Keep familiar products first on the home preview; show one color per new design.
   // P and V are provisional representative choices until the photo colors are confirmed.
   const luxury1012Representatives = ['S1012001P', 'S1012002V'].map(code => luxury1012.find(p => codeOf(p) === code)).filter(Boolean);
-  const decemberNew = sortNewBySupplierAndCode(visible.filter(p => p.sourceInfo === 'NICE_1216'));
+  const decemberNew = sortNewBySupplierAndCode(visible.filter(isDecemberNew));
   const luxuryDecember = decemberNew.filter(p => p.supplier !== '티아라');
   const jessicaWinter = sortJessicaWinter(visible.filter(p => p.sourceInfo === 'JESSICA_WINTER_2026'));
   const luxuryOct18 = sortProducts(visible.filter(p => p.sourceInfo === 'NICE_1018' && p.supplier !== '티아라')).slice(0, 12);
@@ -3191,7 +3196,7 @@ function openDetail(code) {
       ${sizeGuideBlock(p)}
       ${p.sizeReferenceNote ? `<p class="common-note">${safeText(p.sizeReferenceNote)}</p>` : ''}
       ${p.modelReference && !(LANG === 'ko' && p.sourceInfo === 'NICE_1216' && Array.isArray(p.wearTables) && p.wearTables.some(group => group.items && group.items['참고 모델 키'])) ? `<div class="box wear-guide"><b>${({ko:'참고 모델 착용 정보',en:'Reference model fit',zh:'参考模特试穿信息',ja:'参考モデル着用情報'}[LANG] || '참고 모델 착용 정보')}</b><p>${p.modelReference.height}cm / ${p.modelReference.weight}kg${p.modelReference.wearing ? ` · ${p.modelReference.wearing}${LANG === 'ko' ? ' 착용' : ''}` : ''}</p></div>` : ''}
-      ${(['NICE_1216','ANC_26FW4','JESSICA_WINTER_2026','NICE_1107','NICE_1128'].includes(p.sourceInfo)) && (!structuredSizeTables(p) || !p.fabric || !Array.isArray(p.wearTables) || !p.wearTables.length) ? `<p class="common-note">${({ko:'표기되지 않은 실측, 소재 혼용률 및 착용 특성(안감·신축성·비침 등)은 문의해 주세요.',en:'Please enquire for exact measurements, fabric composition, lining, stretch and transparency.',zh:'详细实测、面料成分、里衬及弹性等请咨询。',ja:'実寸・素材混率・裏地・伸縮性等はお問い合わせください。'}[LANG] || '')}</p>` : ''}
+      ${(['NICE_1229','NICE_1216','ANC_26FW4','JESSICA_WINTER_2026','NICE_1107','NICE_1128'].includes(p.sourceInfo)) && (!structuredSizeTables(p) || !p.fabric || !Array.isArray(p.wearTables) || !p.wearTables.length) ? `<p class="common-note">${({ko:'표기되지 않은 실측, 소재 혼용률 및 착용 특성(안감·신축성·비침 등)은 문의해 주세요.',en:'Please enquire for exact measurements, fabric composition, lining, stretch and transparency.',zh:'详细实测、面料成分、里衬及弹性等请咨询。',ja:'実寸・素材混率・裏地・伸縮性等はお問い合わせください。'}[LANG] || '')}</p>` : ''}
       ${wearInfoBlock(p)}
       ${productInfoImageBlock(p)}
       ${colorOptionsBlock(p)}
@@ -3407,11 +3412,12 @@ Promise.all([
   fetch('./products-jessica-winter-2026.json?v=' + VERSION).then(r => r.ok ? r.json() : []),
   fetch('./products-anc-5101-5180.json?v=' + VERSION).then(r => r.ok ? r.json() : []),
   fetch('./products-1128.json?v=' + VERSION).then(r => r.ok ? r.json() : []),
-  fetch('./products-1216.json?v=' + VERSION).then(r => r.ok ? r.json() : [])
+  fetch('./products-1216.json?v=' + VERSION).then(r => r.ok ? r.json() : []),
+  fetch('./products-1229.json?v=' + VERSION).then(r => r.ok ? r.json() : [])
 ])
-  .then(([baseProducts, new929, silhouetteNew, tiara1001, silhouette1012, t059Patch, productInfo1007, productInfo1017, oct18New, tiara1020, nov1107, jessicaWinter2026, ancWinterNew, nov1128, dec1216]) => {
+  .then(([baseProducts, new929, silhouetteNew, tiara1001, silhouette1012, t059Patch, productInfo1007, productInfo1017, oct18New, tiara1020, nov1107, jessicaWinter2026, ancWinterNew, nov1128, dec1216, dec1229]) => {
     const merged = new Map();
-    [...silhouette1012, ...new929, ...silhouetteNew, ...tiara1001, ...t059Patch, ...baseProducts, ...oct18New, ...tiara1020, ...nov1107, ...jessicaWinter2026, ...ancWinterNew, ...nov1128, ...dec1216].forEach(p => merged.set(codeOf(p), p));
+    [...silhouette1012, ...new929, ...silhouetteNew, ...tiara1001, ...t059Patch, ...baseProducts, ...oct18New, ...tiara1020, ...nov1107, ...jessicaWinter2026, ...ancWinterNew, ...nov1128, ...dec1216, ...dec1229].forEach(p => merged.set(codeOf(p), p));
     const infoOverrides = productInfo1007 && typeof productInfo1007 === 'object' ? productInfo1007 : {};
     const infoOct17 = productInfo1017 && typeof productInfo1017 === 'object' ? productInfo1017 : {};
     PRODUCTS = [...merged.values()]
