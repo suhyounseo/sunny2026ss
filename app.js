@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_showroom_20261229_1';
+const VERSION = 'nice_showroom_20261229_2';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -340,8 +340,10 @@ function isShowroomExcludedProduct(p) {
 }
 
 const NICE_PICK_PREVIEW_LIMIT = 16;
-const NICE_PICK_TOTAL_LIMIT = 50;
+const NICE_PICK_TOTAL_LIMIT = 52;
 const NICE_PICK_CODES = [
+  "T613",
+  "T488",
   "ANC-5049",
   "T385",
   "JES-619",

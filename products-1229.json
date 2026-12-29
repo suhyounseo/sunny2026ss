@@ -492,7 +492,7 @@
     "collectionName": "12월 28일 신상",
     "sourceInfo": "NICE_1229",
     "uploadDate": "2026-12-28",
-    "price": null,
+    "price": 158000,
     "stockStatus": "문의",
     "new": true,
     "isNew": true,
@@ -571,7 +571,9 @@
     "color": "차콜 상의/아이보리 하의",
     "variantColor": "차콜 상의/아이보리 하의",
     "designGroupId": "NICE-1229-T731",
-    "homeRepresentative": false
+    "homeRepresentative": false,
+    "size": "55(S) / 66(M) / 77(L)",
+    "sizeComponents": "상의 55(S) / 66(M) / 77(L) · 하의 55(S) / 66(M) / 77(L)"
   },
   {
     "code": "T733",
