@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_showroom_20261230_details_1';
+const VERSION = 'nice_showroom_20261230_hepburn_colors_1';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
