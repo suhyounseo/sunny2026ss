@@ -3394,5 +3394,65 @@
       }
     ],
     "productInfoSource": "P038"
+  },
+  "T487": {
+    "designGroupId": "NICE-HEPBURN-T487-T488",
+    "variantColor": "아이보리",
+    "homeRepresentative": false
+  },
+  "T488": {
+    "designGroupId": "NICE-HEPBURN-T487-T488",
+    "variantColor": "스카이블루",
+    "homeRepresentative": true
+  },
+  "T299": {
+    "designGroupId": "NICE-HEPBURN-T299-T300",
+    "variantColor": "블루그레이/화이트",
+    "homeRepresentative": true
+  },
+  "T300": {
+    "designGroupId": "NICE-HEPBURN-T299-T300",
+    "variantColor": "블랙/화이트",
+    "homeRepresentative": false
+  },
+  "T295": {
+    "designGroupId": "NICE-HEPBURN-T295-T296",
+    "variantColor": "와인",
+    "homeRepresentative": true
+  },
+  "T296": {
+    "designGroupId": "NICE-HEPBURN-T295-T296",
+    "variantColor": "블랙",
+    "homeRepresentative": false
+  },
+  "T297": {
+    "designGroupId": "NICE-HEPBURN-T297-T298",
+    "variantColor": "핑크",
+    "homeRepresentative": true
+  },
+  "T298": {
+    "designGroupId": "NICE-HEPBURN-T297-T298",
+    "variantColor": "블랙/화이트",
+    "homeRepresentative": false
+  },
+  "T003": {
+    "designGroupId": "NICE-HEPBURN-T003-T004",
+    "variantColor": "아이보리",
+    "homeRepresentative": true
+  },
+  "T004": {
+    "designGroupId": "NICE-HEPBURN-T003-T004",
+    "variantColor": "블랙",
+    "homeRepresentative": false
+  },
+  "T001": {
+    "designGroupId": "NICE-HEPBURN-T001-T002",
+    "variantColor": "아이보리",
+    "homeRepresentative": true
+  },
+  "T002": {
+    "designGroupId": "NICE-HEPBURN-T001-T002",
+    "variantColor": "블랙/아이보리",
+    "homeRepresentative": false
   }
 }
