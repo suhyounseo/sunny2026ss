@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_showroom_20261230_detail_tables_4';
+const VERSION = 'nice_showroom_20261231_detail_tables_5';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
