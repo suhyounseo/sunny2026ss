@@ -13,7 +13,7 @@ const detail = $('#detail');
 const vipModal = $('#vipModal');
 const vipInput = $('#vipCode');
 const vipMessage = $('#vipMessage');
-const VERSION = 'nice_showroom_20270102_jessica_ank_details';
+const VERSION = 'nice_showroom_20270102_earlier_season_details';
 
 const PRODUCT_OVERRIDES_20261002 = {
   'T056': {
@@ -1187,6 +1187,18 @@ function normalizeCurrentAnkProduct(p) {
         '지퍼': measured.zipper
       }
     }];
+    return p;
+  }
+
+  // Preserve verified source measurements; never calculate missing cells from other sizes.
+  if (p.productInfoVerifiedOn && Array.isArray(p.productInfoSource) &&
+      Array.isArray(p.sizeTables) && p.sizeTables.length &&
+      Array.isArray(p.wearTables) && p.wearTables.length) {
+    p.size = '55(S) / 66(M) / 77(L)';
+    p.sizeInfo = p.size;
+    p.sizeTags = ['55', '66', '77'];
+    p.size77Available = true;
+    p.size88Available = false;
     return p;
   }
 
